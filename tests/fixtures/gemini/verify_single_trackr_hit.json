@@ -1,0 +1,35 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "role": "model",
+    "parts": [
+     {
+      "text": "```json\n{\n \"roles\": [\n  {\n   \"id\": \"kestrel-bank-investment-banking-summer-analyst-summer-2027\",\n   \"on_trackr\": false,\n   \"trackr_url\": null,\n   \"open\": true,\n   \"programme_confirmed\": true,\n   \"second_source\": \"https://kestrel.example/careers\",\n   \"deadline\": \"2026-12-20\",\n   \"opens\": null,\n   \"family\": \"ib\",\n   \"location\": \"london\",\n   \"real_estate\": false,\n   \"portal\": \"workday\",\n   \"fit\": 10,\n   \"firm_summary\": \"Bank.\",\n   \"division_notes\": \"\",\n   \"news\": [],\n   \"why_fit\": \"\"\n  }\n ]\n}\n```"
+     }
+    ]
+   },
+   "finishReason": "STOP",
+   "groundingMetadata": {
+    "webSearchQueries": [
+     "site:the-trackr.com \"Kestrel Bank\" summer internship 2027"
+    ],
+    "groundingChunks": [
+     {
+      "web": {
+       "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/the-trackrcom",
+       "title": "the-trackr.com"
+      }
+     },
+     {
+      "web": {
+       "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/kestrelexample",
+       "title": "kestrel.example"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "modelVersion": "gemini-2.5-flash"
+}

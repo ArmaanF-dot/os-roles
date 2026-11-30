@@ -1,0 +1,6 @@
+{
+ "error": {
+  "code": 400,
+  "message": "Search Grounding is not supported for this model."
+ }
+}

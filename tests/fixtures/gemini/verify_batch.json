@@ -1,0 +1,50 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "role": "model",
+    "parts": [
+     {
+      "text": "```json\n{\n \"roles\": [\n  {\n   \"id\": \"northbridge-capital-quant-trading-summer-analyst-summer-2027\",\n   \"on_trackr\": false,\n   \"trackr_url\": null,\n   \"open\": true,\n   \"programme_confirmed\": true,\n   \"second_source\": \"https://careers.northbridge.example/summer-2027\",\n   \"deadline\": \"2027-01-10\",\n   \"opens\": \"2026-10-01\",\n   \"family\": \"hedge-fund\",\n   \"location\": \"london\",\n   \"real_estate\": false,\n   \"portal\": \"greenhouse\",\n   \"fit\": 9,\n   \"firm_summary\": \"Northbridge Capital is a London multi-strategy hedge fund.\",\n   \"division_notes\": \"The quant trading desk runs systematic futures strategies.\",\n   \"news\": [\n    {\n     \"date\": \"2026-10-14\",\n     \"title\": \"Northbridge raises $2bn for new macro fund\",\n     \"url\": \"https://news.example/northbridge-macro\"\n    },\n    {\n     \"date\": \"2026-09-02\",\n     \"title\": \"Made-up link\",\n     \"url\": \"not a url\"\n    }\n   ],\n   \"why_fit\": \"Front-office trading seat with direct P&L exposure.\"\n  },\n  {\n   \"id\": \"kestrel-bank-investment-banking-summer-analyst-summer-2027\",\n   \"on_trackr\": true,\n   \"trackr_url\": \"https://app.the-trackr.com/uk-finance/kestrel-bank-ib-summer\",\n   \"open\": true,\n   \"programme_confirmed\": true,\n   \"second_source\": \"https://kestrel.example/careers\",\n   \"deadline\": \"2026-12-20\",\n   \"opens\": null,\n   \"family\": \"ib\",\n   \"location\": \"london\",\n   \"real_estate\": false,\n   \"portal\": \"workday\",\n   \"fit\": 10,\n   \"firm_summary\": \"Bank.\",\n   \"division_notes\": \"\",\n   \"news\": [],\n   \"why_fit\": \"\"\n  }\n ]\n}\n```"
+     }
+    ]
+   },
+   "finishReason": "STOP",
+   "groundingMetadata": {
+    "webSearchQueries": [
+     "site:the-trackr.com \"Northbridge Capital\" summer internship 2027",
+     "Northbridge Capital quant trading summer analyst 2027 deadline",
+     "site:the-trackr.com \"Kestrel Bank\" summer internship 2027",
+     "Kestrel Bank investment banking summer analyst 2027"
+    ],
+    "groundingChunks": [
+     {
+      "web": {
+       "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/careersnorthbridgeexample",
+       "title": "careers.northbridge.example"
+      }
+     },
+     {
+      "web": {
+       "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/newsexample",
+       "title": "news.example"
+      }
+     },
+     {
+      "web": {
+       "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/the-trackrcom",
+       "title": "the-trackr.com"
+      }
+     },
+     {
+      "web": {
+       "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/kestrelexample",
+       "title": "kestrel.example"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "modelVersion": "gemini-2.5-flash"
+}
