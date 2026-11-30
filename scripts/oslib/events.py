@@ -1,6 +1,7 @@
 """Event files: one JSON per event, validated against schemas/events/<type>.json."""
 import json
 import re
+from datetime import datetime, timedelta
 from pathlib import Path
 
 from jsonschema import Draft202012Validator
@@ -78,8 +79,16 @@ def write_event(directory, event: dict) -> Path:
         raise ValueError("; ".join(problems))
     directory = Path(directory)
     directory.mkdir(parents=True, exist_ok=True)
+    text = json.dumps(event, indent=2, sort_keys=True) + "\n"
     path = directory / event_filename(event)
-    path.write_text(json.dumps(event, indent=2, sort_keys=True) + "\n")
+    # Two events of the same type for the same app in the same second would share a name,
+    # and the second would silently replace the first. Move the later one on by a second.
+    while path.exists() and path.read_text() != text:
+        at = datetime.strptime(event["at"], "%Y-%m-%dT%H:%M:%SZ") + timedelta(seconds=1)
+        event["at"] = at.strftime("%Y-%m-%dT%H:%M:%SZ")
+        text = json.dumps(event, indent=2, sort_keys=True) + "\n"
+        path = directory / event_filename(event)
+    path.write_text(text)
     return path
 
 

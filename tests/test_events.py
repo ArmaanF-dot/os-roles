@@ -49,3 +49,19 @@ def test_write_event_rejects_invalid(tmp_path):
     with pytest.raises(ValueError):
         events.write_event(tmp_path, ev)
     assert list(tmp_path.iterdir()) == []
+
+
+def test_write_event_never_overwrites_a_different_event(tmp_path):
+    """Two events of one type for one app in the same second (two emails read in one run,
+    or two failed agents in one health check) share a file name; the second must not replace
+    the first."""
+    base = json.loads((FIX / "valid" / "health.failed.json").read_text())
+    a = dict(base, data={"agent": "inbox", "error": "one"})
+    b = dict(base, data={"agent": "ledger", "error": "two"})
+    pa = events.write_event(tmp_path, dict(a))
+    pb = events.write_event(tmp_path, dict(b))
+    assert pa != pb and len(list(tmp_path.glob("*.json"))) == 2
+    second = json.loads(pb.read_text())
+    assert pb.name == events.event_filename(second) and events.validate(second) == []
+    assert events.write_event(tmp_path, dict(a)) == pa  # the same event again is a no-op
+    assert len(list(tmp_path.glob("*.json"))) == 2
