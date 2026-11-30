@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "events/stage.changed.json",
+  "title": "stage.changed",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "from",
+    "type",
+    "app",
+    "at",
+    "data"
+  ],
+  "properties": {
+    "from": {
+      "enum": [
+        "claude-inbox",
+        "armaan"
+      ]
+    },
+    "type": {
+      "const": "stage.changed"
+    },
+    "app": {
+      "type": "string",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stage"
+      ],
+      "properties": {
+        "stage": {
+          "enum": [
+            "found",
+            "screened",
+            "drafting",
+            "ready-to-fill",
+            "filled",
+            "submitted",
+            "online-test",
+            "video-interview",
+            "assessment-centre",
+            "interview",
+            "final-round",
+            "offer",
+            "rejected",
+            "withdrawn",
+            "closed"
+          ]
+        },
+        "next_action": {
+          "type": "string"
+        },
+        "next_date": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}(:\\d{2})?(Z|[+-]\\d{2}:\\d{2})?)?$"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

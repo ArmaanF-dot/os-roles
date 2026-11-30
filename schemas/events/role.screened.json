@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "events/role.screened.json",
+  "title": "role.screened",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "from",
+    "type",
+    "app",
+    "at",
+    "data"
+  ],
+  "properties": {
+    "from": {
+      "enum": [
+        "gemini"
+      ]
+    },
+    "type": {
+      "const": "role.screened"
+    },
+    "app": {
+      "type": "string",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tier",
+        "score",
+        "brief",
+        "on_trackr"
+      ],
+      "properties": {
+        "tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3
+        },
+        "score": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "brief": {
+          "type": "string",
+          "minLength": 1
+        },
+        "on_trackr": {
+          "const": false
+        },
+        "family": {
+          "enum": [
+            "ib",
+            "sales-trading",
+            "derivatives-trading",
+            "market-maker",
+            "ecm-gp-solutions",
+            "private-equity",
+            "private-credit",
+            "hedge-fund",
+            "asset-management",
+            "insurance",
+            "commodities",
+            "consulting",
+            "pensions-consulting",
+            "other"
+          ]
+        },
+        "portal": {
+          "enum": [
+            "workday",
+            "oracle",
+            "greenhouse",
+            "firm-site",
+            "other"
+          ]
+        }
+      }
+    }
+  }
+}

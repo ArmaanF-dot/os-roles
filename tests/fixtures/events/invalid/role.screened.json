@@ -1,0 +1,12 @@
+{
+  "from": "gemini",
+  "type": "role.screened",
+  "app": "morgan-stanley-st-placement-2027",
+  "at": "yesterday",
+  "data": {
+    "tier": 1,
+    "score": 86,
+    "brief": "briefs/morgan-stanley.md",
+    "on_trackr": false
+  }
+}

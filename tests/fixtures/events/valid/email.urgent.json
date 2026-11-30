@@ -1,0 +1,10 @@
+{
+  "from": "gemini-triage",
+  "type": "email.urgent",
+  "app": "mako-summer-internship-summer-2027",
+  "at": "2026-12-01T06:12:00Z",
+  "data": {
+    "category": "slot-booking",
+    "due": "2026-12-02T17:00:00Z"
+  }
+}

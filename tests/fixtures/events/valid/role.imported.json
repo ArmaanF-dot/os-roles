@@ -1,0 +1,15 @@
+{
+  "from": "vault-import",
+  "type": "role.imported",
+  "app": "mako-summer-internship-summer-2027",
+  "at": "2026-12-01T06:12:00Z",
+  "data": {
+    "firm": "Mako",
+    "role": "Summer Internship 2027",
+    "programme": "summer-2027",
+    "tier": 1,
+    "stage": "online-test",
+    "stage_since": "2026-11-20",
+    "source_url": "vault"
+  }
+}

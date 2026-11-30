@@ -1,0 +1,9 @@
+{
+  "from": "grok",
+  "type": "brief.markets",
+  "app": "",
+  "at": "yesterday",
+  "data": {
+    "file": "markets/2026-12-01.md"
+  }
+}

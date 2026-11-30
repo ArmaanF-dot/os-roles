@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "events/interview.invited.json",
+  "title": "interview.invited",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "from",
+    "type",
+    "app",
+    "at",
+    "data"
+  ],
+  "properties": {
+    "from": {
+      "enum": [
+        "claude-inbox"
+      ]
+    },
+    "type": {
+      "const": "interview.invited"
+    },
+    "app": {
+      "type": "string",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "when",
+        "format"
+      ],
+      "properties": {
+        "when": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string"
+        },
+        "firm": {
+          "type": "string"
+        },
+        "division": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

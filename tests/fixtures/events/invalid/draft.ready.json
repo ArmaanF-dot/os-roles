@@ -1,0 +1,11 @@
+{
+  "from": "claude",
+  "type": "draft.ready",
+  "app": "morgan-stanley-st-placement-2027",
+  "at": "yesterday",
+  "data": {
+    "paths": [
+      "drafts/morgan-stanley-st-placement-2027/cover_letter.md"
+    ]
+  }
+}

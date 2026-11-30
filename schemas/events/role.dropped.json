@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "events/role.dropped.json",
+  "title": "role.dropped",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "from",
+    "type",
+    "app",
+    "at",
+    "data"
+  ],
+  "properties": {
+    "from": {
+      "enum": [
+        "gemini"
+      ]
+    },
+    "type": {
+      "const": "role.dropped"
+    },
+    "app": {
+      "type": "string",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reason"
+      ],
+      "properties": {
+        "reason": {
+          "enum": [
+            "on_trackr",
+            "closed",
+            "dead_link",
+            "out_of_scope",
+            "real_estate",
+            "duplicate"
+          ]
+        },
+        "detail": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

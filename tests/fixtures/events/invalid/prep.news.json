@@ -1,0 +1,9 @@
+{
+  "from": "grok",
+  "type": "prep.news",
+  "app": "altana-wealth-credit-analyst-summer-2027",
+  "at": "yesterday",
+  "data": {
+    "brief": "briefs/altana-wealth-interview.md"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "from": "gemini",
+  "type": "role.dropped",
+  "app": "acme-analyst-summer-2027",
+  "at": "2026-12-01T06:12:00Z",
+  "data": {
+    "reason": "on_trackr"
+  }
+}

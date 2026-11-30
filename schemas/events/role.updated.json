@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "events/role.updated.json",
+  "title": "role.updated",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "from",
+    "type",
+    "app",
+    "at",
+    "data"
+  ],
+  "properties": {
+    "from": {
+      "enum": [
+        "gemini"
+      ]
+    },
+    "type": {
+      "const": "role.updated"
+    },
+    "app": {
+      "type": "string",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "changed"
+      ],
+      "properties": {
+        "changed": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "string"
+          },
+          "propertyNames": {
+            "enum": [
+              "deadline",
+              "opens",
+              "link",
+              "tier",
+              "score",
+              "notes",
+              "portal",
+              "division"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

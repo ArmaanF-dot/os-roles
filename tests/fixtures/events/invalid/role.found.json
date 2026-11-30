@@ -1,0 +1,15 @@
+{
+  "from": "scout",
+  "type": "role.found",
+  "app": "morgan-stanley-st-placement-2027",
+  "at": "yesterday",
+  "data": {
+    "firm": "Morgan Stanley",
+    "role": "Sales & Trading Industrial Placement",
+    "division": "FID",
+    "programme": "placement-2027-28",
+    "link": "https://example.com/apply",
+    "source_url": "https://example.com/careers",
+    "deadline": "2026-12-15"
+  }
+}

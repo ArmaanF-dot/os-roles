@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "events/role.found.json",
+  "title": "role.found",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "from",
+    "type",
+    "app",
+    "at",
+    "data"
+  ],
+  "properties": {
+    "from": {
+      "enum": [
+        "scout",
+        "manual"
+      ]
+    },
+    "type": {
+      "const": "role.found"
+    },
+    "app": {
+      "type": "string",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "firm",
+        "role",
+        "programme",
+        "link",
+        "source_url",
+        "deadline"
+      ],
+      "properties": {
+        "firm": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "division": {
+          "type": "string"
+        },
+        "programme": {
+          "enum": [
+            "summer-2027",
+            "placement-2027-28"
+          ]
+        },
+        "link": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "source_url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "deadline": {
+          "type": "string",
+          "pattern": "^(\\d{4}-\\d{2}-\\d{2}|rolling)$"
+        },
+        "opens": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

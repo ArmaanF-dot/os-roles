@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "events/email.urgent.json",
+  "title": "email.urgent",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "from",
+    "type",
+    "app",
+    "at",
+    "data"
+  ],
+  "properties": {
+    "from": {
+      "enum": [
+        "gemini-triage"
+      ]
+    },
+    "type": {
+      "const": "email.urgent"
+    },
+    "app": {
+      "type": "string",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+    },
+    "data": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "category",
+        "due"
+      ],
+      "properties": {
+        "category": {
+          "enum": [
+            "confirmation",
+            "online-test",
+            "video-interview",
+            "interview-invite",
+            "slot-booking",
+            "assessment-centre",
+            "rejection",
+            "offer",
+            "other"
+          ]
+        },
+        "due": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "firm": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "action": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

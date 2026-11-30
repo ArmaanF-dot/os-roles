@@ -1,0 +1,10 @@
+{
+  "from": "health",
+  "type": "health.failed",
+  "app": "",
+  "at": "yesterday",
+  "data": {
+    "agent": "inbox",
+    "error": "token refresh failed"
+  }
+}

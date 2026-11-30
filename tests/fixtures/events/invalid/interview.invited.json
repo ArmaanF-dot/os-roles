@@ -1,0 +1,10 @@
+{
+  "from": "claude-inbox",
+  "type": "interview.invited",
+  "app": "altana-wealth-credit-analyst-summer-2027",
+  "at": "yesterday",
+  "data": {
+    "when": "2026-12-03T10:00",
+    "format": "video"
+  }
+}
