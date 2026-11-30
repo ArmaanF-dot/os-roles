@@ -1,0 +1,29 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "role": "model",
+    "parts": [
+     {
+      "text": "```json\n{\n \"roles\": [\n  {\n   \"id\": \"fjord-asset-management-graduate-intern-summer-2027\",\n   \"on_trackr\": false,\n   \"trackr_url\": null,\n   \"open\": true,\n   \"programme_confirmed\": true,\n   \"second_source\": \"https://careers.northbridge.example/summer-2027\",\n   \"deadline\": \"2027-01-10\",\n   \"opens\": \"2026-10-01\",\n   \"family\": \"asset-management\",\n   \"location\": \"abroad\",\n   \"real_estate\": false,\n   \"portal\": \"greenhouse\",\n   \"fit\": 9,\n   \"firm_summary\": \"Northbridge Capital is a London multi-strategy hedge fund.\",\n   \"division_notes\": \"The quant trading desk runs systematic futures strategies.\",\n   \"news\": [\n    {\n     \"date\": \"2026-10-14\",\n     \"title\": \"Northbridge raises $2bn for new macro fund\",\n     \"url\": \"https://news.example/northbridge-macro\"\n    },\n    {\n     \"date\": \"2026-09-02\",\n     \"title\": \"Made-up link\",\n     \"url\": \"not a url\"\n    }\n   ],\n   \"why_fit\": \"Front-office trading seat with direct P&L exposure.\"\n  }\n ]\n}\n```"
+     }
+    ]
+   },
+   "finishReason": "STOP",
+   "groundingMetadata": {
+    "webSearchQueries": [
+     "site:the-trackr.com \"Fjord Asset Management\" summer internship 2027"
+    ],
+    "groundingChunks": [
+     {
+      "web": {
+       "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/fjordexample",
+       "title": "fjord.example"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "modelVersion": "gemini-2.5-flash"
+}

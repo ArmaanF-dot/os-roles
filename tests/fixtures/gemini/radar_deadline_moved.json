@@ -1,0 +1,29 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "role": "model",
+    "parts": [
+     {
+      "text": "```json\n{\n \"roles\": [\n  {\n   \"id\": \"northbridge-capital-quant-trading-summer-analyst-summer-2027\",\n   \"on_trackr\": false,\n   \"trackr_url\": null,\n   \"open\": true,\n   \"deadline\": \"2026-12-18\",\n   \"opens\": null,\n   \"link\": null\n  }\n ]\n}\n```"
+     }
+    ]
+   },
+   "finishReason": "STOP",
+   "groundingMetadata": {
+    "webSearchQueries": [
+     "site:the-trackr.com \"Northbridge Capital\" summer internship 2027"
+    ],
+    "groundingChunks": [
+     {
+      "web": {
+       "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/careersnorthbridgeexample",
+       "title": "careers.northbridge.example"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "modelVersion": "gemini-2.5-flash"
+}

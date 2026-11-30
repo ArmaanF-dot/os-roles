@@ -1,0 +1,43 @@
+name: deadline-radar
+# Mondays 08:00 London. Cron is UTC, so it fires at 07:00 and 08:00 UTC and the
+# script only proceeds when London local time is Monday 08:xx.
+on:
+  schedule:
+    - cron: '5 7,8 * * 1'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Run now even if it is not Monday 08:00 London'
+        type: boolean
+        default: true
+concurrency:
+  group: verify-screen
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - run: pip install -r requirements.txt
+      - name: deadline radar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force }}
+        run: python scripts/deadline_radar.py $([ "$FORCE" = "true" ] && echo --force)
+      - name: commit results
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "os-roles bot"
+            git config user.email "os-roles-bot@users.noreply.github.com"
+            git add -A
+            git commit -m "radar: deadline recheck"
+            git pull --rebase origin main && git push
+          fi

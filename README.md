@@ -5,3 +5,13 @@ Public repo. Public firm and role data only. Grok Bot and Gemini work here; noth
 Layout and contracts: see `application-os-plan.md` in the private os-core repo and the build brief. Shared helpers in `scripts/oslib/` are identical to the copy in `os-core`; change them only through workstream A.
 
     pip install -r requirements.txt && pytest
+
+## What lives here
+
+- `agents/` prompts for the Grok Bot routines: `scout.md`, `markets.md`, `interview-news.md`.
+- `scripts/verify_screen.py` (runs on every `role.found` push), `scripts/deadline_radar.py` (Mondays 08:00 London), `scripts/link_check.py`, `scripts/scoring.py`, `scripts/gemini.py`.
+- `roles/{found,screened,dropped,rejected}/`, `briefs/`, `markets/`, `events/`, `requests/` data.
+- `docs/setup/grok-bot.md` and `docs/setup/gemini.md` for the two things only you can set up.
+- Tests use recorded Gemini responses in `tests/fixtures/gemini/`; they never call Gemini or the web.
+
+One-way flow: Scout posts `role.found`; the verifier posts `role.screened`, `role.dropped` or `role.updated`. `os-core` copies only those three (never `role.found`).
