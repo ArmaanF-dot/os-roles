@@ -15,3 +15,5 @@ Layout and contracts: see `application-os-plan.md` in the private os-core repo a
 - Tests use recorded Gemini responses in `tests/fixtures/gemini/`; they never call Gemini or the web.
 
 One-way flow: Scout posts `role.found`; the verifier posts `role.screened`, `role.dropped` or `role.updated`. `os-core` copies only those three (never `role.found`).
+
+Niche discovery: `targets/niche-firms.yaml` (about 110 boutiques, prop and market-making firms, mid-market funds, private credit, family offices and specialist firms) is rotated through by Scout, 15 firms a day; `targets/last-checked.json` tracks coverage. Niche roles get a small score bonus in `scripts/scoring.py`; the tier is unchanged.
