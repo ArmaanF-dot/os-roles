@@ -1,0 +1,15 @@
+{
+  "detail": "manual drop: added to the tracker by hand as capula-trading-and-research-summer-internship-summer-2027 on 1 Dec 2026 while the screener was down",
+  "dropped_at": "2026-12-01T19:45:00Z",
+  "firm": "Capula",
+  "found_events": [
+    "2026-12-01T06-16-32Z-scout-role.found-capula-2027-trading-and-research-summer-internship-summer-2027.json"
+  ],
+  "id": "capula-2027-trading-and-research-summer-internship-summer-2027",
+  "link": "https://apply.workable.com/j/A15A62A8BE",
+  "programme": "summer-2027",
+  "reason": "added_manually",
+  "role": "2027 Trading and Research Summer Internship",
+  "scout_id": "capula-2027-trading-and-research-summer-internship-summer-2027",
+  "source_url": "https://apply.workable.com/capula-investment-management-ltd/jobs/view/A15A62A8BE.md"
+}

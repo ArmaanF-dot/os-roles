@@ -1,0 +1,15 @@
+{
+  "detail": "manual drop: added to the tracker by hand as citi-financing-summer-analyst-summer-2027 on 1 Dec 2026 while the screener was down",
+  "dropped_at": "2026-12-01T19:45:00Z",
+  "firm": "Citi",
+  "found_events": [
+    "2026-12-01T02-56-35Z-scout-role.found-citi-financing-summer-analyst-summer-2027.json"
+  ],
+  "id": "citi-financing-summer-analyst-summer-2027",
+  "link": "https://jobs.citi.com/job/london/banking-financing-summer-analyst-london-united-kingdom-2027/287/102161051408",
+  "programme": "summer-2027",
+  "reason": "added_manually",
+  "role": "Financing Summer Analyst",
+  "scout_id": "citi-financing-summer-analyst-summer-2027",
+  "source_url": "https://jobs.citi.com/job/london/banking-financing-summer-analyst-london-united-kingdom-2027/287/102161051408"
+}
