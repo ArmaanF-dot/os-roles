@@ -1,0 +1,464 @@
+# Niche target list: London and UK boutiques, mid-market and specialist firms.
+# Public data only. Scout checks the least recently checked firms each day (agents/scout.md).
+# `site` is the firm's home page; Scout finds the careers or early-careers page from it.
+# `family` uses the criteria.public.md family ids. Applications go through the firm's own site only.
+# Never add a the-trackr.com URL, a real estate firm, or anything personal.
+firms:
+  # advisory-boutique
+  - name: "PJT Partners"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.pjtpartners.com
+  - name: "Perella Weinberg Partners"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.pwpartners.com
+  - name: "Moelis"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.moelis.com
+  - name: "Houlihan Lokey"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.hl.com
+  - name: "Evercore"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.evercore.com
+  - name: "Lazard"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.lazard.com
+  - name: "Centerview Partners"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.centerview.com
+  - name: "Arma Partners"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.armapartners.com
+  - name: "Lincoln International"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.lincolninternational.com
+  - name: "Alantra"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.alantra.com
+  - name: "Harris Williams"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.harriswilliams.com
+  - name: "Peel Hunt"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.peelhunt.com
+  - name: "Panmure Liberum"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.panmureliberum.com
+  - name: "Cavendish"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.cavendish.com
+  - name: "Berenberg"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.berenberg.com
+  - name: "Zeus Capital"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.zeuscapital.co.uk
+  - name: "Canaccord Genuity"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.canaccordgenuity.com
+  - name: "finnCap"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.finncap.com
+  - name: "Singer Capital Markets"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.singercm.com
+  - name: "Investec"
+    kind: advisory-boutique
+    family: ib
+    site: https://www.investec.com
+  # market-maker
+  - name: "Optiver"
+    kind: market-maker
+    family: market-maker
+    site: https://www.optiver.com
+  - name: "IMC Trading"
+    kind: market-maker
+    family: market-maker
+    site: https://www.imc.com
+  - name: "Flow Traders"
+    kind: market-maker
+    family: market-maker
+    site: https://www.flowtraders.com
+  - name: "Jane Street"
+    kind: market-maker
+    family: market-maker
+    site: https://www.janestreet.com
+  - name: "Hudson River Trading"
+    kind: market-maker
+    family: market-maker
+    site: https://www.hudsonrivertrading.com
+  - name: "XTX Markets"
+    kind: market-maker
+    family: market-maker
+    site: https://www.xtxmarkets.com
+  - name: "Citadel Securities"
+    kind: market-maker
+    family: market-maker
+    site: https://www.citadelsecurities.com
+  - name: "Jump Trading"
+    kind: market-maker
+    family: market-maker
+    site: https://www.jumptrading.com
+  - name: "DRW"
+    kind: market-maker
+    family: market-maker
+    site: https://www.drw.com
+  - name: "Akuna Capital"
+    kind: market-maker
+    family: market-maker
+    site: https://www.akunacapital.com
+  - name: "Tower Research Capital"
+    kind: market-maker
+    family: market-maker
+    site: https://www.tower-research.com
+  - name: "Susquehanna International Group"
+    kind: market-maker
+    family: market-maker
+    site: https://www.sig.com
+  - name: "Maven Securities"
+    kind: market-maker
+    family: market-maker
+    site: https://www.mavensecurities.com
+  - name: "Mako"
+    kind: market-maker
+    family: market-maker
+    site: https://www.makotrading.com
+  - name: "Virtu Financial"
+    kind: market-maker
+    family: market-maker
+    site: https://www.virtu.com
+  - name: "Belvedere Trading"
+    kind: market-maker
+    family: market-maker
+    site: https://www.belvederetrading.com
+  - name: "Old Mission Capital"
+    kind: market-maker
+    family: market-maker
+    site: https://www.oldmissioncapital.com
+  - name: "Wintermute"
+    kind: market-maker
+    family: market-maker
+    site: https://www.wintermute.com
+  # quant-prop
+  - name: "G-Research"
+    kind: quant-prop
+    family: derivatives-trading
+    site: https://www.gresearch.com
+  - name: "Squarepoint Capital"
+    kind: quant-prop
+    family: derivatives-trading
+    site: https://www.squarepoint-capital.com
+  - name: "Qube Research and Technologies"
+    kind: quant-prop
+    family: derivatives-trading
+    site: https://www.qube-rt.com
+  # hedge-fund
+  - name: "Marshall Wace"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.mwam.com
+  - name: "Brevan Howard"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.brevanhoward.com
+  - name: "Millennium"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.mlp.com
+  - name: "Balyasny"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.bamfunds.com
+  - name: "ExodusPoint"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.exoduspoint.com
+  - name: "Man Group"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.man.com
+  - name: "Winton"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.winton.com
+  - name: "Capula"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.capulagroup.com
+  - name: "Egerton Capital"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.egertoncapital.com
+  - name: "Lansdowne Partners"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.lansdownepartners.com
+  - name: "Aspect Capital"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.aspectcapital.com
+  - name: "CQS"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.cqs.com
+  - name: "Fulcrum Asset Management"
+    kind: hedge-fund
+    family: hedge-fund
+    site: https://www.fulcrumasset.com
+  # private-credit
+  - name: "Hayfin"
+    kind: private-credit
+    family: private-credit
+    site: https://www.hayfin.com
+  - name: "Intermediate Capital Group"
+    kind: private-credit
+    family: private-credit
+    site: https://www.icgam.com
+  - name: "Park Square Capital"
+    kind: private-credit
+    family: private-credit
+    site: https://www.parksquarecapital.com
+  - name: "Pemberton"
+    kind: private-credit
+    family: private-credit
+    site: https://www.pembertonam.com
+  - name: "Arcmont"
+    kind: private-credit
+    family: private-credit
+    site: https://www.arcmontam.com
+  - name: "Kartesia"
+    kind: private-credit
+    family: private-credit
+    site: https://www.kartesia.com
+  - name: "Tikehau Capital"
+    kind: private-credit
+    family: private-credit
+    site: https://www.tikehaucapital.com
+  - name: "Sixth Street"
+    kind: private-credit
+    family: private-credit
+    site: https://www.sixthstreet.com
+  - name: "Bain Capital Credit"
+    kind: private-credit
+    family: private-credit
+    site: https://www.baincapitalcredit.com
+  - name: "Pollen Street"
+    kind: private-credit
+    family: private-credit
+    site: https://www.pollenstreetgroup.com
+  - name: "Cheyne Capital"
+    kind: private-credit
+    family: private-credit
+    site: https://www.cheynecapital.com
+  # mid-market-pe
+  - name: "Inflexion"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.inflexion.com
+  - name: "Vitruvian Partners"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.vitruvianpartners.com
+  - name: "LDC"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.ldc.co.uk
+  - name: "Graphite Capital"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.graphitecapital.com
+  - name: "Bridgepoint"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.bridgepoint.eu
+  - name: "Hg"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.hgcapital.com
+  - name: "Penta Capital"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.pentacapital.com
+  - name: "Livingbridge"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.livingbridge.com
+  - name: "Charterhouse Capital Partners"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.charterhouse.co.uk
+  - name: "Epiris"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.epiris.co.uk
+  - name: "Duke Street"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.dukestreet.com
+  - name: "Oakley Capital"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.oakleycapital.com
+  - name: "Exponent"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.exponentpe.com
+  - name: "Searchlight Capital"
+    kind: mid-market-pe
+    family: private-equity
+    site: https://www.searchlightcap.com
+  # family-office-wealth
+  - name: "RIT Capital Partners"
+    kind: family-office-wealth
+    family: asset-management
+    site: https://www.ritcap.com
+  - name: "Sandaire"
+    kind: family-office-wealth
+    family: asset-management
+    site: https://www.sandaire.com
+  - name: "Stonehage Fleming"
+    kind: family-office-wealth
+    family: asset-management
+    site: https://www.stonehagefleming.com
+  - name: "Cazenove Capital"
+    kind: family-office-wealth
+    family: asset-management
+    site: https://www.cazenovecapital.com
+  - name: "Lombard Odier"
+    kind: family-office-wealth
+    family: asset-management
+    site: https://www.lombardodier.com
+  - name: "Rathbones"
+    kind: family-office-wealth
+    family: asset-management
+    site: https://www.rathbones.com
+  - name: "Brooks Macdonald"
+    kind: family-office-wealth
+    family: asset-management
+    site: https://www.brooksmacdonald.com
+  # specialist-asset-manager
+  - name: "Troy Asset Management"
+    kind: specialist-asset-manager
+    family: asset-management
+    site: https://www.troyasset.com
+  - name: "Ruffer"
+    kind: specialist-asset-manager
+    family: asset-management
+    site: https://www.ruffer.co.uk
+  - name: "Lindsell Train"
+    kind: specialist-asset-manager
+    family: asset-management
+    site: https://www.lindselltrain.com
+  - name: "Hosking Partners"
+    kind: specialist-asset-manager
+    family: asset-management
+    site: https://www.hoskingpartners.com
+  - name: "Orbis"
+    kind: specialist-asset-manager
+    family: asset-management
+    site: https://www.orbis.com
+  - name: "Artemis"
+    kind: specialist-asset-manager
+    family: asset-management
+    site: https://www.artemisfunds.com
+  - name: "Jupiter"
+    kind: specialist-asset-manager
+    family: asset-management
+    site: https://www.jupiteram.com
+  - name: "Polar Capital"
+    kind: specialist-asset-manager
+    family: asset-management
+    site: https://www.polarcapital.com
+  - name: "Liontrust"
+    kind: specialist-asset-manager
+    family: asset-management
+    site: https://www.liontrust.co.uk
+  - name: "Ninety One"
+    kind: specialist-asset-manager
+    family: asset-management
+    site: https://www.ninetyone.com
+  # commodities-trader
+  - name: "Vitol"
+    kind: commodities-trader
+    family: commodities
+    site: https://www.vitol.com
+  - name: "Trafigura"
+    kind: commodities-trader
+    family: commodities
+    site: https://www.trafigura.com
+  - name: "Gunvor"
+    kind: commodities-trader
+    family: commodities
+    site: https://www.gunvorgroup.com
+  - name: "Mercuria"
+    kind: commodities-trader
+    family: commodities
+    site: https://www.mercuria.com
+  - name: "Freepoint Commodities"
+    kind: commodities-trader
+    family: commodities
+    site: https://www.freepointcommodities.com
+  - name: "Hartree Partners"
+    kind: commodities-trader
+    family: commodities
+    site: https://www.hartreepartners.com
+  # specialist-insurer
+  - name: "Hiscox"
+    kind: specialist-insurer
+    family: insurance
+    site: https://www.hiscox.com
+  - name: "Beazley"
+    kind: specialist-insurer
+    family: insurance
+    site: https://www.beazley.com
+  - name: "Lancashire"
+    kind: specialist-insurer
+    family: insurance
+    site: https://www.lancashiregroup.com
+  - name: "Brit"
+    kind: specialist-insurer
+    family: insurance
+    site: https://www.britinsurance.com
+  - name: "Ascot"
+    kind: specialist-insurer
+    family: insurance
+    site: https://www.ascotgroup.com
+  - name: "Conduit Re"
+    kind: specialist-insurer
+    family: insurance
+    site: https://www.conduit-re.com
+  - name: "Convex"
+    kind: specialist-insurer
+    family: insurance
+    site: https://www.convexin.com
+  - name: "Chaucer"
+    kind: specialist-insurer
+    family: insurance
+    site: https://www.chaucergroup.com
+  - name: "Canopius"
+    kind: specialist-insurer
+    family: insurance
+    site: https://www.canopius.com
+  - name: "Lloyd's"
+    kind: specialist-insurer
+    family: insurance
+    site: https://www.lloyds.com

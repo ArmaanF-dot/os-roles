@@ -203,3 +203,31 @@ def test_link_check():
     assert link_check.check("https://a.example/moved", session=links).verdict == "on_trackr"
     assert link_check.check("https://app.the-trackr.com/role", session=links).verdict == "on_trackr"
     assert "https://app.the-trackr.com/role" not in links.calls
+
+
+def test_listed_firm_is_niche_and_gets_bonus(tmp_path):
+    found(tmp_path, "Optiver Europe", "Trading Summer Internship", "https://optiver.example/apply")
+    s = verify_screen.run(tmp_path, today=TODAY, post=FakeGemini("verify_niche_listed.json"),
+                          link_session=FakeLinks(), now=NOW)
+    rid = "optiver-europe-trading-summer-internship-summer-2027"
+    assert s["screened"] == [rid]
+    rec = json.loads((tmp_path / "roles" / "screened" / f"{rid}.json").read_text())
+    assert rec["niche"] is True and rec["niche_kind"] == "market-maker"
+    assert rec["tier"] == 1 and rec["score"] == 50 + 28 + 9 + 5
+
+
+def test_niche_flag_from_gemini_needs_a_second_source(tmp_path):
+    found(tmp_path, "Northbridge Capital", "Quant Trading Summer Analyst 2027", "https://careers.northbridge.example/apply")
+    verify_screen.run(tmp_path, today=TODAY, post=FakeGemini("verify_niche_unconfirmed.json"),
+                      link_session=FakeLinks(), now=NOW)
+    rec = next(iter(rolestore.records(tmp_path, "screened").values()))
+    assert rec["niche"] is True and rec["niche_kind"] == "" and rec["confirmed"] is False
+    assert rec["score"] == 50 + 28 + 9                  # no bonus without confirmation
+
+
+def test_non_niche_control(tmp_path):
+    found(tmp_path, "Northbridge Capital", "Quant Trading Summer Analyst 2027", "https://careers.northbridge.example/apply")
+    verify_screen.run(tmp_path, today=TODAY, post=FakeGemini("verify_not_niche.json"),
+                      link_session=FakeLinks(), now=NOW)
+    rec = next(iter(rolestore.records(tmp_path, "screened").values()))
+    assert rec["niche"] is False and rec["score"] == 87

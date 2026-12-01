@@ -131,7 +131,8 @@ def run(root: Path = rolestore.ROOT, today: date | None = None, post=None, link_
                     and not link_check.is_trackr(new_link) and link_check.check(new_link, session=link_session).ok:
                 changed["link"] = new_link
             _, new_score = scoring.score(rec["family"], rec["location"], _fit_back(rec),
-                                         changed.get("deadline", rec["deadline"]), today)
+                                         changed.get("deadline", rec["deadline"]), today,
+                                         niche=rec.get("niche", False), confirmed=rec.get("confirmed", True))
             if new_score != rec["score"]:
                 changed["score"] = str(new_score)
             if changed:

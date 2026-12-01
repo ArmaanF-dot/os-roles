@@ -17,6 +17,7 @@ TIER_POINTS = {1: 50, 2: 30, 3: 10}
 LOCATION_POINTS = {"london": 10, "uk": 6, "abroad": 0}
 LOCATIONS = tuple(LOCATION_POINTS)
 PORTALS = ("workday", "oracle", "greenhouse", "firm-site", "other")
+NICHE_BONUS = 5  # boutiques, prop shops and specialist firms get far fewer applicants
 ROLLING_URGENCY = 12  # rolling roles fill early, so treat them as fairly urgent
 
 _DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -74,10 +75,16 @@ def fit_points(fit10: float, location: str) -> int:
     return min(30, round(fit10 * 2) + LOCATION_POINTS.get(location, 0))
 
 
-def score(family: str, location: str, fit10: float, deadline: str, today: date) -> tuple[int, int]:
-    """Return (tier, score 0-100). Call scope_problem first."""
+def score(family: str, location: str, fit10: float, deadline: str, today: date,
+          niche: bool = False, confirmed: bool = True) -> tuple[int, int]:
+    """Return (tier, score 0-100). Call scope_problem first.
+
+    A niche role gets NICHE_BONUS on top of tier, fit and urgency, but only once a second
+    source confirms the programme exists; the tier itself never changes."""
     tier = tier_for(family)
     if tier is None:
         raise ValueError(f"family {family!r} has no tier")
     total = TIER_POINTS[tier] + fit_points(fit10, location) + urgency(deadline, today)
+    if niche and confirmed:
+        total += NICHE_BONUS
     return tier, max(0, min(100, total))

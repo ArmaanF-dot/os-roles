@@ -22,7 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from scripts import gemini, link_check, rolestore, scoring  # noqa: E402
+from scripts import gemini, link_check, rolestore, scoring, targets  # noqa: E402
 from scripts.oslib import events as ev  # noqa: E402
 from scripts.oslib import ntfy  # noqa: E402
 from scripts.oslib.fail import run_agent  # noqa: E402
@@ -42,14 +42,18 @@ For EACH role below:
     cities, abroad); whether it is real estate; whether it is still open; the portal
     (one of {portals}); fit 0-10 for a penultimate-year economics student aiming at a
     high-earning banking route (10 = front-office banking, trading or investing).
- 4. For the firm brief: 2-3 sentences on what the firm does, 1-2 on the division,
+ 4. niche: true if the firm is a boutique, mid-market or specialist firm (advisory boutique, prop or
+    market-making firm, small or mid-size fund, private credit manager, family office, specialist
+    insurer or commodity trader) and NOT a bulge-bracket bank, Big Four firm or large household-name
+    graduate scheme.
+ 5. For the firm brief: 2-3 sentences on what the firm does, 1-2 on the division,
     2-3 recent deals or news items from the last 6 months each with date, title and
     a real URL, and one sentence on why it fits a banking route.
 Never invent URLs or dates; use null when unsure. Output ONLY one JSON object, no prose:
 {{"roles": [{{"id": str, "on_trackr": bool, "trackr_url": str|null, "open": bool,
   "programme_confirmed": bool, "second_source": str|null, "deadline": "YYYY-MM-DD"|"rolling"|null,
   "opens": "YYYY-MM-DD"|null, "family": str, "location": str, "real_estate": bool,
-  "portal": str, "fit": number, "firm_summary": str, "division_notes": str,
+  "portal": str, "niche": bool, "fit": number, "firm_summary": str, "division_notes": str,
   "news": [{{"date": "YYYY-MM-DD", "title": str, "url": str}}], "why_fit": str}}]}}
 
 Roles:
@@ -166,7 +170,10 @@ def decide(role: dict, res: dict, today: date) -> tuple[str, dict]:
         fit = max(0.0, min(10.0, float(res.get("fit", 5))))
     except (TypeError, ValueError):
         fit = 5.0
-    tier, score = scoring.score(family, location, fit, deadline, today)
+    target = targets.lookup(role["firm"])
+    niche = bool(res.get("niche")) or target is not None
+    confirmed = bool(res.get("programme_confirmed"))
+    tier, score = scoring.score(family, location, fit, deadline, today, niche=niche, confirmed=confirmed)
     portal = res.get("portal") if res.get("portal") in scoring.PORTALS else "other"
     opens = res.get("opens") if isinstance(res.get("opens"), str) else role.get("opens", "")
     rec = {
@@ -176,7 +183,7 @@ def decide(role: dict, res: dict, today: date) -> tuple[str, dict]:
         "portal": portal, "tier": tier, "score": score,
         "fit": fit,
         "brief": f"briefs/{rolestore.firm_slug(role['firm'])}.md",
-        "confirmed": bool(res.get("programme_confirmed")), "second_source": _url(res.get("second_source")) or "",
+        "confirmed": confirmed, "niche": niche, "niche_kind": target["kind"] if target else "", "second_source": _url(res.get("second_source")) or "",
         "on_trackr": False,
     }
     return "screened", rec
