@@ -1,0 +1,15 @@
+{
+  "detail": "manual drop",
+  "dropped_at": "2026-12-01T03:19:20Z",
+  "firm": "Rothschild & Co",
+  "found_events": [
+    "2026-12-01T02-56-35Z-scout-role.found-rothschild-and-co-leveraged-finance-summer-analyst-programme-summer-2027.json"
+  ],
+  "id": "rothschild-and-co-leveraged-finance-summer-analyst-programme-summer-2027",
+  "link": "https://rothschildandco.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/2/opp/1056-Leveraged-Finance-2027-Summer-Analyst-Programme/en-GB",
+  "programme": "summer-2027",
+  "reason": "manual drop",
+  "role": "Leveraged Finance Summer Analyst Programme",
+  "scout_id": "rothschild-and-co-leveraged-finance-summer-analyst-programme-summer-2027",
+  "source_url": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/leveraged-finance-2027-summer-analyst-programme---london/"
+}
