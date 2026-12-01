@@ -2,6 +2,8 @@
 
 The model is one setting (GEMINI_MODEL). Free-tier grounding exists only on
 gemini-2.5-flash / gemini-2.5-flash-lite (500 grounded requests a day, shared);
+(1 Dec 2026: gemini-2.5-flash is closed to keys created after Google retired it, so the
+default is gemini-3.8-flash; grounding there may need billing.)
 on Gemini 3 models it needs billing. If Google retires the model or grounding is
 refused, the call raises and the agent stops and alerts (hard rule 10).
 
@@ -16,7 +18,7 @@ from dataclasses import dataclass, field
 
 import requests
 
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.8-flash"
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 MIN_GAP_SECONDS = 7  # stays under ~10 requests a minute
 
