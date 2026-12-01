@@ -188,7 +188,7 @@ def test_gemini_parse_and_errors():
 
 def test_default_model_is_free_grounding_model(monkeypatch):
     monkeypatch.delenv("GEMINI_MODEL", raising=False)
-    assert gemini.model_name() == "gemini-2.5-flash"
+    assert gemini.model_name() == "gemini-3.8-flash"
     monkeypatch.setenv("GEMINI_MODEL", "gemini-3.8-flash")
     assert gemini.model_name() == "gemini-3.8-flash"
 

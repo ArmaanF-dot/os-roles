@@ -24,3 +24,5 @@ The verifier uses a handful of requests a day, so the limit is not a concern.
 ## 3. Privacy note
 
 On the free tier Google may use the content of requests to improve its products. The verifier only sends public firm and role data, never anything about you.
+
+**Update, 1 December 2026:** Google now refuses `gemini-2.5-flash` for new API keys ("no longer available to new users"), so the default moved to `gemini-3.8-flash`. If Google Search grounding is refused on that model, billing must be enabled on the key's Google project, or set the `GEMINI_MODEL` Actions variable to a model that allows it.
