@@ -1,21 +1,28 @@
-"""Verifier and screener (Gemini). Runs on every push of a role.found event.
+"""Verifier and screener. Runs on every push of a role.found event or a screen answer.
 
 For each role.found that has not been handled yet:
   1. Trackr by URL: link or source_url on the-trackr.com -> role.dropped on_trackr.
   2. Link check (HTTP 200 or a bot wall; not the-trackr.com).
-  3. Gemini with Google Search, a few roles per call: site:the-trackr.com check,
-     second-source confirmation of programme and deadline, family, location, fit,
-     and the facts for briefs/<firm>.md.
+  3. The search step: site:the-trackr.com check, second-source confirmation of
+     programme and deadline, family, location, fit, and the facts for briefs/<firm>.md.
+     Two screeners (SCREENER, default grok):
+       grok    free. The role is queued in screens/queue/<id>.json; the Grok "Screen"
+               routine (agents/screen.md) searches and writes screens/<id>.json; its
+               push runs this script again, which reads the answer.
+       gemini  Gemini with Google Search grounding (needs a paid key since Dec 2026).
   4. Tier and score computed in scripts/scoring.py (weights 50/30/20).
   5. Post role.screened or role.dropped.
 
-The Trackr check is enforced, not trusted: if Gemini did not actually run a
-the-trackr.com search for a role, that role stays pending and an alert is sent;
-if the search turned up a the-trackr.com page, the role is dropped.
+The Trackr check is enforced as far as each screener allows. Gemini's grounding
+metadata shows the searches it ran, so a role whose the-trackr.com search never ran
+stays pending and an alert is sent. Grok must report the exact query it ran; an
+answer without one is thrown back to the queue and an alert is sent. Grok's
+second source and news links are link-checked here and dropped if dead.
 
 Usage: python scripts/verify_screen.py
 """
 import argparse
+import os
 import sys
 from datetime import date, datetime, timezone
 from pathlib import Path
@@ -30,6 +37,11 @@ from scripts.oslib.timeutil import iso_z, london  # noqa: E402
 
 BATCH = 4
 RETRY_DAYS = 3
+QUEUE_DIR = "screens/queue"
+ANSWER_DIR = "screens"
+DONE_DIR = "screens/done"
+MAX_NEWS = 5
+SCREENER_LABEL = {"gemini": "Gemini with Google Search", "grok": "Grok with web search"}
 REAL_ESTATE_WORDS = ("real estate", "property investment", "reit", "proptech")
 
 PROMPT = """You are the verifier for a UK finance internship search. Use Google Search.
@@ -146,6 +158,80 @@ def ask_batch(roles: list[dict], post) -> tuple[dict, dict]:
     return results, problems
 
 
+# ---------------------------------------------------------------- Grok step
+
+def queue_record(role: dict, at: str) -> dict:
+    return {"id": role["id"], "firm": role["firm"], "role": role["role"], "division": role.get("division", ""),
+            "programme": role["programme"], "programme_words": programme_words(role["programme"]),
+            "link": role["link"], "deadline": role["deadline"], "queued_at": at}
+
+
+def _link_ok(url, session) -> bool:
+    return bool(_url(url)) and link_check.check(url, session=session).ok
+
+
+def check_grok_answer(role: dict, ans, session) -> tuple[dict | None, str | None]:
+    """Return (result in the Gemini shape, None) or (None, problem)."""
+    if not isinstance(ans, dict) or ans.get("id") != role["id"]:
+        return None, "Grok answer is not a JSON object for this role id"
+    query = ans.get("trackr_query")
+    if not isinstance(query, str) or not trackr_query_ran(role["firm"], [query]):
+        return None, "Grok answer has no the-trackr.com search for this firm"
+    if not isinstance(ans.get("on_trackr"), bool):
+        return None, "Grok answer has no true/false on_trackr"
+    res = dict(ans)
+    hits = [u for u in [ans.get("trackr_url"), *(ans.get("trackr_results") or [])]
+            if isinstance(u, str) and link_check.is_trackr(u)]
+    if hits and not res["on_trackr"]:
+        # Grok saw a the-trackr.com page for this firm's programme but said no: trust the page.
+        res.update(on_trackr=True, trackr_url=hits[0], trackr_note="a the-trackr.com page came up in the search")
+    if res.get("programme_confirmed") and not _link_ok(res.get("second_source"), session):
+        res.update(programme_confirmed=False, second_source=None)
+    news = [n for n in res.get("news") or [] if isinstance(n, dict)][:MAX_NEWS]
+    res["news"] = [n for n in news if _link_ok(n.get("url"), session)]
+    return res, None
+
+
+def grok_step(root: Path, roles: list[dict], pending, now: datetime, at: str, summary: dict,
+              session) -> dict:
+    """Read Grok's answers; queue roles that have none. Returns results by id."""
+    results = {}
+    for role in roles:
+        rid = role["id"]
+        qrel, arel = f"{QUEUE_DIR}/{rid}.json", f"{ANSWER_DIR}/{rid}.json"
+        apath = root / arel
+        if not apath.exists():
+            qpath = root / qrel
+            if qpath.exists():
+                try:
+                    queued = datetime.fromisoformat(rolestore.load_json(qpath)["queued_at"].replace("Z", "+00:00"))
+                except (ValueError, KeyError, TypeError):
+                    queued = now
+                age = (now - queued).days
+                if age >= RETRY_DAYS:
+                    summary["problems"][rid] = f"queued for Grok for {age} days with no answer (is the Screen routine running?)"
+            else:
+                pending.write_json(qrel, queue_record(role, at))
+            summary["waiting"].append(rid)
+            continue
+        try:
+            ans = rolestore.load_json(apath)
+        except (ValueError, OSError):
+            ans = None
+        res, problem = check_grok_answer(role, ans, session)
+        if problem:
+            # Throw it back: Grok redoes the role on its next run.
+            pending.remove(arel)
+            summary["problems"][rid] = problem
+            summary["waiting"].append(rid)
+            continue
+        pending.remove(qrel)
+        pending.remove(arel)
+        pending.write_json(f"{DONE_DIR}/{rid}.json", ans)
+        results[rid] = res
+    return results
+
+
 # ---------------------------------------------------------------- decisions
 
 def decide(role: dict, res: dict, today: date) -> tuple[str, dict]:
@@ -154,7 +240,7 @@ def decide(role: dict, res: dict, today: date) -> tuple[str, dict]:
         return "dropped", {"reason": "on_trackr",
                            "detail": res.get("trackr_url") or res.get("trackr_note") or "listed on the-trackr.com"}
     if res.get("real_estate"):
-        return "dropped", {"reason": "real_estate", "detail": "Gemini classed it as real estate"}
+        return "dropped", {"reason": "real_estate", "detail": "the screener classed it as real estate"}
     if res.get("open") is False:
         return "dropped", {"reason": "closed", "detail": "second source says applications are closed"}
     family = res.get("family") if res.get("family") in scoring.FAMILIES else "other"
@@ -189,8 +275,8 @@ def decide(role: dict, res: dict, today: date) -> tuple[str, dict]:
     return "screened", rec
 
 
-def brief_markdown(firm: str, res: dict, roles: list[dict], today: date) -> str:
-    lines = [f"# {firm}", "", f"_Updated {today.isoformat()} by the verifier (Gemini with Google Search). "
+def brief_markdown(firm: str, res: dict, roles: list[dict], today: date, screener: str = "gemini") -> str:
+    lines = [f"# {firm}", "", f"_Updated {today.isoformat()} by the verifier ({SCREENER_LABEL[screener]}). "
              "Public sources only; spot-check every link._", "",
              "## What the firm does", "", (res.get("firm_summary") or "Not found.").strip(), ""]
     if res.get("division_notes"):
@@ -213,12 +299,25 @@ def brief_markdown(firm: str, res: dict, roles: list[dict], today: date) -> str:
 # ---------------------------------------------------------------- run
 
 def event(etype: str, app: str, data: dict, at: str) -> dict:
+    # "gemini" is the shared schema's name for the verifier, whichever screener ran.
     return {"from": "gemini", "type": etype, "app": app, "at": at, "data": data}
 
 
+def screener_name(screener: str | None, post) -> str:
+    if screener:
+        return screener
+    if post is not None:  # a Gemini stub was passed in (tests)
+        return "gemini"
+    name = os.environ.get("SCREENER", "").strip().lower() or "grok"
+    if name not in SCREENER_LABEL:
+        raise RuntimeError(f"SCREENER must be grok or gemini, not {name!r}")
+    return name
+
+
 def run(root: Path = rolestore.ROOT, today: date | None = None, post=None, link_session=None,
-        now: datetime | None = None) -> dict:
+        now: datetime | None = None, screener: str | None = None) -> dict:
     root = Path(root)
+    screener = screener_name(screener, post)
     now = now or datetime.now(timezone.utc)
     today = today or london(now).date()
     at = iso_z(now)
@@ -285,10 +384,16 @@ def run(root: Path = rolestore.ROOT, today: date | None = None, post=None, link_
         to_ask.append(role)
 
     firm_results: dict[str, tuple[dict, list[dict]]] = {}
-    for i in range(0, len(to_ask), BATCH):
-        group = to_ask[i:i + BATCH]
-        results, problems = ask_batch(group, post)
-        summary["problems"].update(problems)
+    if screener == "grok":
+        groups = [(to_ask, grok_step(root, to_ask, pending, now, at, summary, link_session))]
+    else:
+        groups = []
+        for i in range(0, len(to_ask), BATCH):
+            group = to_ask[i:i + BATCH]
+            results, problems = ask_batch(group, post)
+            summary["problems"].update(problems)
+            groups.append((group, results))
+    for group, results in groups:
         for role in group:
             res = results.get(role["id"])
             if res is None:
@@ -309,10 +414,23 @@ def run(root: Path = rolestore.ROOT, today: date | None = None, post=None, link_
         # Keep roles screened earlier for the same firm in the brief's role list.
         earlier = [r for r in screened.values() if rolestore.firm_slug(r["firm"]) == fslug
                    and r["id"] not in {x["id"] for x in recs}]
-        pending.write_text(f"briefs/{fslug}.md", brief_markdown(recs[0]["firm"], res, earlier + recs, today))
+        pending.write_text(f"briefs/{fslug}.md", brief_markdown(recs[0]["firm"], res, earlier + recs, today,
+                                                                  screener))
+
+    if screener == "grok":
+        _tidy_queue(root, pending, set(screened) | set(dropped) | {r for r, _ in summary["dropped"]})
 
     summary["written"] = [str(p.relative_to(root)) for p in pending.flush()]
     return summary
+
+
+def _tidy_queue(root: Path, pending, handled: set[str]):
+    """Take roles already screened or dropped some other way out of Grok's queue."""
+    qdir = root / QUEUE_DIR
+    for q in sorted(qdir.glob("*.json")) if qdir.is_dir() else []:
+        if q.stem in handled:
+            pending.remove(f"{QUEUE_DIR}/{q.name}")
+            pending.remove(f"{ANSWER_DIR}/{q.name}")
 
 
 def _drop(pending, role, reason, detail, at, summary):

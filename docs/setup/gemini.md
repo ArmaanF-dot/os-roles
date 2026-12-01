@@ -1,5 +1,7 @@
 # Gemini setup (about 5 minutes)
 
+> **Not used by default since 1 December 2026.** Free keys can no longer use Google Search grounding, so the verifier now screens through the free Grok Screen routine (`agents/screen.md`). This page only matters if you set the repository variable `SCREENER` to `gemini` with a paid key.
+
 The verifier and the Monday deadline radar call the Gemini API from GitHub Actions in this repo.
 
 ## 1. Create the key

@@ -1,11 +1,13 @@
 name: verify-screen
-# Runs when Scout pushes a role.found event. Link check, then the Gemini verifier.
+# Runs when Scout pushes a role.found event, and when the Grok Screen routine pushes
+# answers to screens/. Link check, then the screener (SCREENER variable: grok by
+# default, which is free; gemini needs a paid key).
 # Public repo, so these minutes are free. Bot commits use GITHUB_TOKEN, which does
 # not retrigger workflows, so there is no loop.
 on:
   push:
     branches: [main]
-    paths: ['events/*role.found*.json']
+    paths: ['events/*role.found*.json', 'screens/*.json']
   workflow_dispatch:
 concurrency:
   group: verify-screen
@@ -23,6 +25,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: verify and screen
         env:
+          SCREENER: ${{ vars.SCREENER }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}

@@ -8,6 +8,9 @@ Rechecks every role in roles/screened/:
     role.updated (with the new score when urgency moves it).
 Dropped roles move from roles/screened/ to roles/dropped/.
 
+The Gemini step runs only when SCREENER=gemini (it needs a paid key since Dec 2026).
+With the default free Grok screener, the radar does the deadline and link checks only.
+
 Usage: python scripts/deadline_radar.py [--force]   (--force skips the Monday 08:00 check)
 """
 import argparse
@@ -21,7 +24,7 @@ from scripts import gemini, link_check, rolestore, scoring  # noqa: E402
 from scripts.oslib import ntfy  # noqa: E402
 from scripts.oslib.fail import run_agent  # noqa: E402
 from scripts.oslib.timeutil import iso_z, london  # noqa: E402
-from scripts.verify_screen import BATCH, event, programme_words, trackr_query_ran  # noqa: E402
+from scripts.verify_screen import BATCH, event, programme_words, screener_name, trackr_query_ran  # noqa: E402
 
 PROMPT = """You are rechecking open UK finance internship roles. Use Google Search.
 For EACH role below:
@@ -101,6 +104,8 @@ def run(root: Path = rolestore.ROOT, today: date | None = None, post=None, link_
             continue
         live.append(rec)
 
+    if screener_name(None, post) != "gemini":
+        live = []
     for i in range(0, len(live), BATCH):
         group = live[i:i + BATCH]
         results, problems = recheck(group, post)
