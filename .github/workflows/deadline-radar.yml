@@ -26,6 +26,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: deadline radar
         env:
+          SCREENER: ${{ vars.SCREENER }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}

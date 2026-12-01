@@ -54,7 +54,7 @@ These sources are for **finding** a role, never for applying. Always follow the 
 
 ### D. Do not rank, do not label
 
-Do not try to mark roles as niche, set a tier or a score. The verifier recognises listed firms and also asks Gemini whether any other firm is niche, then ranks accordingly (niche roles get a small bonus once a second source confirms the programme; the tier is unchanged). Your job is only to find real, open roles.
+Do not try to mark roles as niche, set a tier or a score. The verifier recognises listed firms and the separate Screen step judges whether any other firm is niche, then ranks accordingly (niche roles get a small bonus once a second source confirms the programme; the tier is unchanged). Your job is only to find real, open roles.
 
 ### E. Record where you found it
 
