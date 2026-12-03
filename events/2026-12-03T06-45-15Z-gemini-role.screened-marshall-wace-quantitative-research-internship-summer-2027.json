@@ -1,0 +1,14 @@
+{
+  "app": "marshall-wace-quantitative-research-internship-summer-2027",
+  "at": "2026-12-03T06:45:15Z",
+  "data": {
+    "brief": "briefs/marshall-wace.md",
+    "family": "hedge-fund",
+    "on_trackr": false,
+    "portal": "greenhouse",
+    "score": 82,
+    "tier": 1
+  },
+  "from": "gemini",
+  "type": "role.screened"
+}

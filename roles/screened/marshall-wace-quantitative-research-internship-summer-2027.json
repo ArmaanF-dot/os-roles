@@ -1,0 +1,28 @@
+{
+  "brief": "briefs/marshall-wace.md",
+  "confirmed": true,
+  "deadline": "2027-01-12",
+  "division": "Quantitative Research",
+  "family": "hedge-fund",
+  "firm": "Marshall Wace",
+  "fit": 4.0,
+  "found_events": [
+    "2026-12-03T06-16-45Z-scout-role.found-marshall-wace-quantitative-research-internship-2027-summer-2027.json"
+  ],
+  "id": "marshall-wace-quantitative-research-internship-summer-2027",
+  "link": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002",
+  "location": "london",
+  "niche": true,
+  "niche_kind": "hedge-fund",
+  "on_trackr": false,
+  "opens": "",
+  "portal": "greenhouse",
+  "programme": "summer-2027",
+  "role": "Quantitative Research Internship 2027",
+  "score": 82,
+  "scout_id": "marshall-wace-quantitative-research-internship-2027-summer-2027",
+  "screened_at": "2026-12-03T06:45:15Z",
+  "second_source": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002",
+  "source_url": "https://www.mwam.com/quantitative-research-internship/",
+  "tier": 1
+}

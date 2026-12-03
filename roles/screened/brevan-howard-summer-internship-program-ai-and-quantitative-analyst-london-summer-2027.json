@@ -1,15 +1,28 @@
 {
-  "detail": "https://app.the-trackr.com/uk-finance/",
-  "dropped_at": "2026-12-03T06:23:07Z",
+  "brief": "briefs/brevan-howard.md",
+  "confirmed": true,
+  "deadline": "rolling",
+  "division": "AI & Quantitative Analyst",
+  "family": "hedge-fund",
   "firm": "Brevan Howard",
+  "fit": 5.0,
   "found_events": [
     "2026-12-03T06-16-45Z-scout-role.found-brevan-howard-2027-summer-internship-program-ai-and-quantitative-analyst-london-summer-2027.json"
   ],
   "id": "brevan-howard-summer-internship-program-ai-and-quantitative-analyst-london-summer-2027",
   "link": "https://careers.brevanhoward.com/gb/en/job/BHABHAGBJR101605EXTERNALENGB/2027-Summer-Internship-Program-AI-Quantitative-Analyst-London",
+  "location": "london",
+  "niche": true,
+  "niche_kind": "hedge-fund",
+  "on_trackr": false,
+  "opens": "",
+  "portal": "other",
   "programme": "summer-2027",
-  "reason": "on_trackr",
   "role": "2027 Summer Internship Program - AI & Quantitative Analyst, London",
+  "score": 87,
   "scout_id": "brevan-howard-2027-summer-internship-program-ai-and-quantitative-analyst-london-summer-2027",
-  "source_url": "https://careers.brevanhoward.com/gb/en/early-careers"
+  "screened_at": "2026-12-03T06:45:15Z",
+  "second_source": "https://careers.brevanhoward.com/gb/en/job/BHABHAGBJR101605EXTERNALENGB/2027-Summer-Internship-Program-AI-Quantitative-Analyst-London",
+  "source_url": "https://careers.brevanhoward.com/gb/en/early-careers",
+  "tier": 1
 }

@@ -1,0 +1,14 @@
+{
+  "app": "brevan-howard-summer-internship-program-trading-london-summer-2027",
+  "at": "2026-12-03T06:45:15Z",
+  "data": {
+    "brief": "briefs/brevan-howard.md",
+    "family": "hedge-fund",
+    "on_trackr": false,
+    "portal": "other",
+    "score": 93,
+    "tier": 1
+  },
+  "from": "gemini",
+  "type": "role.screened"
+}
