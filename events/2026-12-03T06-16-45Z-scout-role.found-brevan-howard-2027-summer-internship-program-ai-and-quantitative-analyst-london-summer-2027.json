@@ -1,0 +1,15 @@
+{
+  "from": "scout",
+  "type": "role.found",
+  "app": "brevan-howard-2027-summer-internship-program-ai-and-quantitative-analyst-london-summer-2027",
+  "at": "2026-12-03T06:16:45Z",
+  "data": {
+    "firm": "Brevan Howard",
+    "role": "2027 Summer Internship Program - AI & Quantitative Analyst, London",
+    "division": "AI & Quantitative Analyst",
+    "programme": "summer-2027",
+    "link": "https://careers.brevanhoward.com/gb/en/job/BHABHAGBJR101605EXTERNALENGB/2027-Summer-Internship-Program-AI-Quantitative-Analyst-London",
+    "source_url": "https://careers.brevanhoward.com/gb/en/early-careers",
+    "deadline": "rolling"
+  }
+}

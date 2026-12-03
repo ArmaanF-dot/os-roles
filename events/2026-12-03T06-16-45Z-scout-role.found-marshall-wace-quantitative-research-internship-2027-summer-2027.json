@@ -1,0 +1,15 @@
+{
+  "from": "scout",
+  "type": "role.found",
+  "app": "marshall-wace-quantitative-research-internship-2027-summer-2027",
+  "at": "2026-12-03T06:16:45Z",
+  "data": {
+    "firm": "Marshall Wace",
+    "role": "Quantitative Research Internship 2027",
+    "division": "Quantitative Research",
+    "programme": "summer-2027",
+    "link": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002",
+    "source_url": "https://www.mwam.com/quantitative-research-internship/",
+    "deadline": "2027-01-12"
+  }
+}
