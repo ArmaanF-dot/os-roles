@@ -1,27 +1,11 @@
 {
-  "id": "marshall-wace-quantitative-research-internship-summer-2027",
-  "trackr_query": "site:the-trackr.com \"Marshall Wace\" summer internship 2027",
-  "trackr_results": [
-    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
-    "https://the-trackr.com/blog/application-limits-by-firm-how-many-times-you-can-apply-in-2027/",
-    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/",
-    "https://the-trackr.com/blog/spring-week-timeline-2027-when-uk-finance-firms-open-applications/"
-  ],
-  "on_trackr": true,
-  "trackr_url": "https://the-trackr.com/blog/summer-2027-internship-timeline/",
-  "open": true,
-  "programme_confirmed": true,
-  "second_source": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002",
   "deadline": null,
-  "opens": null,
-  "family": "hedge-fund",
-  "location": "london",
-  "real_estate": false,
-  "portal": "greenhouse",
-  "niche": true,
-  "fit": 4,
-  "firm_summary": "Marshall Wace is a London-based hedge fund managing quantitative, systematic and fundamental long/short equity strategies. It launched the MW TOPS alpha-capture platform in 2002 and manages around $80bn.",
   "division_notes": "Quantitative Research internship in London, 28 June to 3 September 2027, aimed at penultimate-year Master's or PhD students in STEM subjects.",
+  "family": "hedge-fund",
+  "firm_summary": "Marshall Wace is a London-based hedge fund managing quantitative, systematic and fundamental long/short equity strategies. It launched the MW TOPS alpha-capture platform in 2002 and manages around $80bn.",
+  "fit": 4,
+  "id": "marshall-wace-quantitative-research-internship-summer-2027",
+  "location": "london",
   "news": [
     {
       "date": "2026-08-11",
@@ -39,5 +23,21 @@
       "url": "https://hedgeweek.com/news/marshall-wace-funds-fall-as-october-market-rout-hits-hedge-fund-returns"
     }
   ],
+  "niche": true,
+  "on_trackr": true,
+  "open": true,
+  "opens": null,
+  "portal": "greenhouse",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002",
+  "trackr_query": "site:the-trackr.com \"Marshall Wace\" summer internship 2027",
+  "trackr_results": [
+    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
+    "https://the-trackr.com/blog/application-limits-by-firm-how-many-times-you-can-apply-in-2027/",
+    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/",
+    "https://the-trackr.com/blog/spring-week-timeline-2027-when-uk-finance-firms-open-applications/"
+  ],
+  "trackr_url": "https://the-trackr.com/blog/summer-2027-internship-timeline/",
   "why_fit": "A top-tier London hedge fund with a systematic edge, though this role targets STEM Master's or PhD students rather than economics undergraduates."
 }

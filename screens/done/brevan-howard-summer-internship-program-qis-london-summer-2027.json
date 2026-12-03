@@ -1,27 +1,11 @@
 {
-  "id": "brevan-howard-summer-internship-program-qis-london-summer-2027",
-  "trackr_query": "site:the-trackr.com \"Brevan Howard\" summer internship 2027",
-  "trackr_results": [
-    "https://app.the-trackr.com/uk-finance/",
-    "https://the-trackr.com/blog/application-limits-by-firm-how-many-times-you-can-apply-in-2027/",
-    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
-    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/"
-  ],
-  "on_trackr": true,
-  "trackr_url": "https://app.the-trackr.com/uk-finance/",
-  "open": true,
-  "programme_confirmed": true,
-  "second_source": "https://careers.brevanhoward.com/gb/en/job/BHABHAGBJR101633EXTERNALENGB/2027-Summer-Internship-Program-QIS-London",
   "deadline": null,
-  "opens": null,
-  "family": "hedge-fund",
-  "location": "london",
-  "real_estate": false,
-  "portal": "other",
-  "niche": true,
-  "fit": 6,
-  "firm_summary": "Brevan Howard is a global hedge fund manager founded in 2002, running discretionary macro strategies in rates, FX and equities with over $35bn under management. It also runs BH Digital for crypto and digital assets, and employs over 1,050 people across hubs including London, Geneva and New York.",
   "division_notes": "QIS is the firm's quantitative investment strategies area, building systematic strategies.",
+  "family": "hedge-fund",
+  "firm_summary": "Brevan Howard is a global hedge fund manager founded in 2002, running discretionary macro strategies in rates, FX and equities with over $35bn under management. It also runs BH Digital for crypto and digital assets, and employs over 1,050 people across hubs including London, Geneva and New York.",
+  "fit": 6,
+  "id": "brevan-howard-summer-internship-program-qis-london-summer-2027",
+  "location": "london",
   "news": [
     {
       "date": "2026-06-18",
@@ -39,5 +23,21 @@
       "url": "https://www.businessinsider.com/brevan-howard-digital-assets-new-hires-strategies-chris-rayner-cook-2026-10"
     }
   ],
+  "niche": true,
+  "on_trackr": true,
+  "open": true,
+  "opens": null,
+  "portal": "other",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://careers.brevanhoward.com/gb/en/job/BHABHAGBJR101633EXTERNALENGB/2027-Summer-Internship-Program-QIS-London",
+  "trackr_query": "site:the-trackr.com \"Brevan Howard\" summer internship 2027",
+  "trackr_results": [
+    "https://app.the-trackr.com/uk-finance/",
+    "https://the-trackr.com/blog/application-limits-by-firm-how-many-times-you-can-apply-in-2027/",
+    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
+    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/"
+  ],
+  "trackr_url": "https://app.the-trackr.com/uk-finance/",
   "why_fit": "Brevan Howard is a leading macro hedge fund, so the internship gives early exposure to front-office trading and investing."
 }
