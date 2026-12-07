@@ -15,3 +15,11 @@ Vitruvian Partners: no careers link found on home page; /careers returned 404 on
 Graphite Capital: no careers link found on home page; /careers returned 404 on 2026-12-05
 Charterhouse Capital Partners: no careers link found on home page; /careers returned 404 on 2026-12-05
 Hg: no careers link found on home page; /careers returned 404 on 2026-12-05
+Polar Capital: site did not respond (connection failed) on 2026-12-07
+Mercuria: site did not respond (connection failed) on 2026-12-07
+Ninety One: site 403 to automated fetch on 2026-12-07
+Vitol: site 403 to automated fetch on 2026-12-07
+Gunvor: site 403 to automated fetch on 2026-12-07
+Hartree Partners: site 403 to automated fetch on 2026-12-07
+Hiscox: site 403 to automated fetch on 2026-12-07
+Liontrust: /careers returned 404 on 2026-12-07
