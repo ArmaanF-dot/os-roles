@@ -1,0 +1,15 @@
+{
+  "detail": "https://app.the-trackr.com/uk-finance/",
+  "dropped_at": "2026-12-09T06:24:59Z",
+  "firm": "Zeus Capital",
+  "found_events": [
+    "2026-12-09T06-17-50Z-scout-role.found-zeus-capital-zeus-internship-2027-summer-2027.json"
+  ],
+  "id": "zeus-capital-zeus-internship-summer-2027",
+  "link": "https://zeuscapital.co.uk/2027-zeus-internship/",
+  "programme": "summer-2027",
+  "reason": "on_trackr",
+  "role": "Zeus Internship 2027",
+  "scout_id": "zeus-capital-zeus-internship-2027-summer-2027",
+  "source_url": "https://zeuscapital.co.uk/news/zeus-2027-internship/"
+}

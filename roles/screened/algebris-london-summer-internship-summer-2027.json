@@ -1,0 +1,28 @@
+{
+  "brief": "briefs/algebris.md",
+  "confirmed": true,
+  "deadline": "2026-12-31",
+  "division": "Asset Management",
+  "family": "asset-management",
+  "firm": "Algebris",
+  "fit": 6.0,
+  "found_events": [
+    "2026-12-09T06-17-50Z-scout-role.found-algebris-london-summer-internship-2027-summer-2027.json"
+  ],
+  "id": "algebris-london-summer-internship-summer-2027",
+  "link": "https://www.algebris.com/careers/",
+  "location": "london",
+  "niche": true,
+  "niche_kind": "",
+  "on_trackr": false,
+  "opens": "",
+  "portal": "firm-site",
+  "programme": "summer-2027",
+  "role": "London Summer Internship 2027",
+  "score": 70,
+  "scout_id": "algebris-london-summer-internship-2027-summer-2027",
+  "screened_at": "2026-12-09T06:24:59Z",
+  "second_source": "https://www.algebris.com/careers/",
+  "source_url": "https://www.algebris.com/careers/",
+  "tier": 2
+}

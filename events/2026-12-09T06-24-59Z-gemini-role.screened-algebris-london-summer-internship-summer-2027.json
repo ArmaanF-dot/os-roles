@@ -1,0 +1,14 @@
+{
+  "app": "algebris-london-summer-internship-summer-2027",
+  "at": "2026-12-09T06:24:59Z",
+  "data": {
+    "brief": "briefs/algebris.md",
+    "family": "asset-management",
+    "on_trackr": false,
+    "portal": "firm-site",
+    "score": 70,
+    "tier": 2
+  },
+  "from": "gemini",
+  "type": "role.screened"
+}
