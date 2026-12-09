@@ -1,0 +1,15 @@
+{
+  "from": "scout",
+  "type": "role.found",
+  "app": "scotiabank-2027-uk-treasury-summer-internship-summer-2027",
+  "at": "2026-12-09T06:17:50Z",
+  "data": {
+    "firm": "Scotiabank",
+    "role": "2027 UK Treasury Summer Internship",
+    "division": "Treasury",
+    "programme": "summer-2027",
+    "link": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Treasury-Summer-Internship-ENG/607844217/",
+    "source_url": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Treasury-Summer-Internship-ENG/607844217/",
+    "deadline": "rolling"
+  }
+}

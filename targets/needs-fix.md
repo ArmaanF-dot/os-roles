@@ -25,3 +25,4 @@ Hiscox: site 403 to automated fetch on 2026-12-07
 Liontrust: /careers returned 404 on 2026-12-07
 Conduit Re: listed site https://www.conduit-re.com did not resolve on 2026-12-08
 Houlihan Lokey: careers page blocked by Incapsula to automated fetch on 2026-12-08
+Peel Hunt: internships page returned 403 to automated fetch on 2026-12-09
