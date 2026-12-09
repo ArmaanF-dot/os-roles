@@ -1,0 +1,43 @@
+{
+  "deadline": "rolling",
+  "division_notes": "The 2027 UK Treasury Summer Internship is a 10-week London placement in Group Treasury from June to the end of August 2027, covering liquidity and balance-sheet management, funding, interest-rate risk and treasury marketing, with some shadowing of dealers. It is designed for first-year undergraduates, or second-year students on a four-year degree, and applications are reviewed on a rolling basis.",
+  "family": "other",
+  "firm_summary": "Scotiabank (the Bank of Nova Scotia) is a Canadian bank offering personal and commercial banking, wealth management and private banking, and corporate and investment banking. Its Europe operations, in London and Dublin, sit in Global Banking & Markets, which covers debt and equity financing, mergers and acquisitions, corporate banking, sales, trading and research, fixed income, derivatives, energy, foreign exchange and precious metals.",
+  "fit": 4,
+  "id": "scotiabank-uk-treasury-summer-internship-summer-2027",
+  "location": "london",
+  "news": [
+    {
+      "date": "2026-09-16",
+      "title": "Bank of Nova Scotia admits £2bn covered bonds to LSE trading",
+      "url": "https://uk.investing.com/news/stock-market-news/bank-of-nova-scotia-admits-2bn-covered-bonds-to-lse-trading-93CH-4871018"
+    },
+    {
+      "date": "2026-10-30",
+      "title": "Scotiabank closes previously announced transaction to fully acquire Scotia Group Jamaica Limited",
+      "url": "https://scotiabank.investorroom.com/2026-10-30-Scotiabank-closes-previously-announced-transaction-to-fully-acquire-Scotia-Group-Jamaica-Limited"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Scotiabank announces plans to open branch in Madrid, Spain",
+      "url": "https://scotiabank.investorroom.com/2026-11-24-Scotiabank-Announces-Plans-to-Open-Branch-in-Madrid,-Spain"
+    }
+  ],
+  "niche": false,
+  "on_trackr": true,
+  "open": true,
+  "opens": null,
+  "portal": "other",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://jobs.scotiabank.com/job/London-%28UK%29-2027-UK-Treasury-Summer-Internship-ENG/607844217/",
+  "trackr_query": "site:the-trackr.com \"Scotiabank\" summer internship 2027",
+  "trackr_results": [
+    "https://the-trackr.com/blog/first-year-summer-internships-uk/",
+    "https://the-trackr.com/blog/spring-week-timeline-2027-when-uk-finance-firms-open-applications/",
+    "https://app.the-trackr.com/uk-finance/",
+    "https://the-trackr.com/blog/summer-2027-internship-timeline/"
+  ],
+  "trackr_url": "https://app.the-trackr.com/uk-finance/",
+  "why_fit": "Group Treasury gives some markets exposure through funding and liquidity, but it is not a front-office trading seat and the programme is aimed at first-year students."
+}

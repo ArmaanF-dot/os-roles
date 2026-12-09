@@ -1,0 +1,40 @@
+{
+  "deadline": "2026-12-18",
+  "division_notes": "The Zeus Internship 2027 is a 10-week programme from Monday 28 June to Friday 3 September 2027, with places in Investment Banking in London and Manchester and Equity Research in London. It is aimed at penultimate-year or final-year undergraduates, recent graduates and postgraduates, and the firm's announcement of 7 December 2026 says the programme is now open, with applications closing on 18 December 2026.",
+  "family": "ib",
+  "firm_summary": "Zeus Capital is an independent UK financial services group operating across public and private capital markets, with offices in London, Manchester, Leeds and Bristol. It acts as nominated adviser, broker and bookrunner on fundraisings, placings and acquisitions for listed and growing companies, and it also has an equity research team.",
+  "fit": 8,
+  "id": "zeus-capital-zeus-internship-summer-2027",
+  "location": "london",
+  "news": [
+    {
+      "date": "2026-10-13",
+      "title": "Zeus acted as Financial Adviser, Nominated Adviser and Broker to Likewise Group plc on its £14.9m strategic acquisition of certain assets of Headlam Group plc and HFD Limited",
+      "url": "https://zeuscapital.co.uk/transactions/like-oct26/"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "Zeus acted as Sole Broker in the £12.5m fundraise for Avacta Group plc",
+      "url": "https://zeuscapital.co.uk/transactions/avct-oct26/"
+    },
+    {
+      "date": "2026-09-01",
+      "title": "Zeus acted as Nominated Adviser and Sole Bookrunner on the oversubscribed £5.1m placing, subscription and retail offer for Windar Photonics plc",
+      "url": "https://zeuscapital.co.uk/transactions/wpho-sept26/"
+    }
+  ],
+  "niche": true,
+  "on_trackr": true,
+  "open": true,
+  "opens": "2026-12-07",
+  "portal": "firm-site",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://zeuscapital.co.uk/news/zeus-2027-internship/",
+  "trackr_query": "site:the-trackr.com \"Zeus Capital\" summer internship 2027",
+  "trackr_results": [
+    "https://app.the-trackr.com/uk-finance/"
+  ],
+  "trackr_url": "https://app.the-trackr.com/uk-finance/",
+  "why_fit": "A UK advisory boutique where interns work on live investment-banking transactions, which is a direct front-office banking route."
+}

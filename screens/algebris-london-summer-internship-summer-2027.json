@@ -1,0 +1,33 @@
+{
+  "deadline": "2026-12-31",
+  "division_notes": "The London Summer Internship 2027 is a small summer-analyst intake in asset management, open to penultimate-year and final-year students, including master's students. The firm's careers page says the application window is now open and will close on 31 December 2026; candidates apply by sending a CV and cover letter.",
+  "family": "asset-management",
+  "firm_summary": "Algebris Investments is a global, active, specialist asset manager focused primarily on financial-sector credit, alongside private-markets and climate strategies. It is headquartered in London and runs a small summer internship for students interested in asset management.",
+  "fit": 6,
+  "id": "algebris-london-summer-internship-summer-2027",
+  "location": "london",
+  "news": [
+    {
+      "date": "2026-09-30",
+      "title": "Algebris Green Transition Fund marks its first international acquisition with Spain-based Vector Renewables",
+      "url": "https://www.algebris.com/press/algebris-green-transition-fund-marks-its-first-international-acquisition-with-spain-based-vector-renewables/"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Global Credit Bullets: Risk-off deepens as the Fed turns hawkish",
+      "url": "https://www.algebris.com/market-views/global-credit-bullets-risk-off-deepens-as-the-fed-turns-hawkish/"
+    }
+  ],
+  "niche": true,
+  "on_trackr": false,
+  "open": true,
+  "opens": null,
+  "portal": "firm-site",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://www.algebris.com/careers/",
+  "trackr_query": "site:the-trackr.com \"Algebris\" summer internship 2027",
+  "trackr_results": [],
+  "trackr_url": null,
+  "why_fit": "A specialist London asset manager focused on financial credit, so the internship is investing exposure, though it sits in asset management rather than front-office banking."
+}
