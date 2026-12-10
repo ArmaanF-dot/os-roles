@@ -1,0 +1,10 @@
+{
+  "app": "pimco-summer-intern-account-analyst-london-summer-2027",
+  "at": "2026-12-10T06:22:23Z",
+  "data": {
+    "detail": "https://app.the-trackr.com/uk-finance/",
+    "reason": "on_trackr"
+  },
+  "from": "gemini",
+  "type": "role.dropped"
+}

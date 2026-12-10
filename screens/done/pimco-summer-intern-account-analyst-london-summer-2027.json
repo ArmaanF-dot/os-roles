@@ -1,26 +1,11 @@
 {
-  "id": "pimco-summer-intern-account-analyst-london-summer-2027",
-  "trackr_query": "site:the-trackr.com \"PIMCO\" summer internship 2027",
-  "trackr_results": [
-    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/",
-    "https://app.the-trackr.com/uk-finance/",
-    "https://the-trackr.com/blog/spring-week-timeline-2027-when-uk-finance-firms-open-applications/"
-  ],
-  "on_trackr": true,
-  "trackr_url": "https://app.the-trackr.com/uk-finance/",
-  "open": true,
-  "programme_confirmed": true,
-  "second_source": "https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/XMLNAME-2027-Summer-Intern---Account-Analyst--London--Arabic--French-or-Italian-Speaking-_R106802",
   "deadline": "rolling",
-  "opens": null,
-  "family": "asset-management",
-  "location": "london",
-  "real_estate": false,
-  "portal": "workday",
-  "niche": false,
-  "fit": 5,
-  "firm_summary": "PIMCO is one of the world's largest fixed income asset managers, running public and private credit strategies for institutional and retail clients globally. Its London office covers portfolio management, client solutions, analytics and technology.",
   "division_notes": "Account management supports institutional client relationships and reporting, a client-facing rather than investing role.",
+  "family": "asset-management",
+  "firm_summary": "PIMCO is one of the world's largest fixed income asset managers, running public and private credit strategies for institutional and retail clients globally. Its London office covers portfolio management, client solutions, analytics and technology.",
+  "fit": 5,
+  "id": "pimco-summer-intern-account-analyst-london-summer-2027",
+  "location": "london",
   "news": [
     {
       "date": null,
@@ -33,5 +18,20 @@
       "url": "https://ir.ares.com/news/ares-and-pimco-commit-over-dollar2-billion-to-eni-in-long-term-partnership-agreement/d6fc7c38-a5d4-4764-bace-59b1bdb14249"
     }
   ],
+  "niche": false,
+  "on_trackr": true,
+  "open": true,
+  "opens": null,
+  "portal": "workday",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://pimco.wd1.myworkdayjobs.com/en-US/pimco-careers/job/XMLNAME-2027-Summer-Intern---Account-Analyst--London--Arabic--French-or-Italian-Speaking-_R106802",
+  "trackr_query": "site:the-trackr.com \"PIMCO\" summer internship 2027",
+  "trackr_results": [
+    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/",
+    "https://app.the-trackr.com/uk-finance/",
+    "https://the-trackr.com/blog/spring-week-timeline-2027-when-uk-finance-firms-open-applications/"
+  ],
+  "trackr_url": "https://app.the-trackr.com/uk-finance/",
   "why_fit": "A summer internship at a major credit investor gives buy-side exposure and is a pipeline to PIMCO's Analyst Program, though this role is client-facing rather than front-office investing."
 }
