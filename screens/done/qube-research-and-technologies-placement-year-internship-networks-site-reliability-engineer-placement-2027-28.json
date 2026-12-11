@@ -1,0 +1,39 @@
+{
+  "deadline": "rolling",
+  "division_notes": "The role is a 12-month technology placement in London, working on network site reliability. It is an engineering position rather than a front-office investing one.",
+  "family": "hedge-fund",
+  "firm_summary": "Qube Research & Technologies (QRT) is a global quantitative and systematic investment manager trading liquid asset classes worldwide. Its approach combines data, research, technology and trading expertise. It is headquartered in London and manages roughly $60 billion.",
+  "fit": 3,
+  "id": "qube-research-and-technologies-placement-year-internship-networks-site-reliability-engineer-placement-2027-28",
+  "location": "london",
+  "news": [
+    {
+      "date": "2026-11-25",
+      "title": "Qube seeks US licence to make markets in options",
+      "url": "https://www.financemagnates.com/forex/60-billion-hedge-fund-qube-seeks-us-license-to-make-markets-in-options/"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "QRT to merge $2 billion hedge fund with flagship Qube strategy",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-26/qrt-to-merge-2-billion-hedge-fund-with-flagship-qube-strategy"
+    }
+  ],
+  "niche": false,
+  "on_trackr": false,
+  "open": true,
+  "opens": null,
+  "portal": "greenhouse",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
+  "trackr_query": "site:the-trackr.com \"Qube Research & Technologies\" placement 2027",
+  "trackr_results": [
+    "https://app.the-trackr.com/uk-finance/",
+    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/",
+    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
+    "https://the-trackr.com/blog/application-limits-by-firm-how-many-times-you-can-apply-in-2027/",
+    "https://app.the-trackr.com/uk-engineering/summer-internships"
+  ],
+  "trackr_url": null,
+  "why_fit": "It gives exposure to a leading quantitative hedge fund, though the role is technical and STEM-focused, so it is a weak route into banking for an economics student."
+}
