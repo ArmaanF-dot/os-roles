@@ -28,3 +28,8 @@ Houlihan Lokey: careers page blocked by Incapsula to automated fetch on 2026-12-
 Peel Hunt: internships page returned 403 to automated fetch on 2026-12-09
 Maven Securities: /careers did not respond (connection failed) on 2026-12-10
 Tower Research Capital: careers page 403 to automated fetch on 2026-12-10
+Arcmont: listed site https://www.arcmontam.com failed TLS handshake on 2026-12-15 (checked via https://arcmont.com instead)
+Pollen Street: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-15
+Cheyne Capital: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-15
+Vitruvian Partners: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-15
+Inflexion: no careers link on home page or sitemap; /careers returned 404 on 2026-12-15 (a Trakstar careers portal exists but is not linked from the site)
