@@ -1,0 +1,15 @@
+{
+  "detail": "https://app.the-trackr.com/uk-finance/",
+  "dropped_at": "2026-12-15T18:32:48Z",
+  "firm": "Citi",
+  "found_events": [
+    "2026-12-15T06-36-28Z-scout-role.found-citi-citi-research-summer-analyst-summer-2027.json"
+  ],
+  "id": "citi-citi-research-summer-analyst-summer-2027",
+  "link": "https://jobs.citi.com/job/london/client-citi-research-summer-analyst-london-united-kingdom-2027/287/102161055920",
+  "programme": "summer-2027",
+  "reason": "on_trackr",
+  "role": "Citi Research Summer Analyst",
+  "scout_id": "citi-citi-research-summer-analyst-summer-2027",
+  "source_url": "https://uk.linkedin.com/jobs/view/client-citi-research-summer-analyst-london-united-kingdom-2027-at-citi-4486923465"
+}

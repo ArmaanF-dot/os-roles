@@ -1,0 +1,44 @@
+{
+  "deadline": null,
+  "division_notes": "The Client - Citi Research Summer Analyst programme is a 10-week internship in London from June to August 2027, in which interns join a team covering a specific industry or macro area, build models and databases, and shadow analysts at company meetings. It is aimed at students graduating in Summer 2028, and high-performing interns are considered for a full-time position in 2028. The posting on jobs.citi.com is dated 19 October 2026 and gives no deadline; applications are submitted through Citi's Workday.",
+  "family": "ib",
+  "firm_summary": "Citi (Citigroup) is a US bulge-bracket bank with a global institutional business spanning investment banking, markets, research, services and wealth management. Its London operations are a major hub for its European banking, markets and research activities.",
+  "fit": 7,
+  "id": "citi-citi-research-summer-analyst-summer-2027",
+  "location": "london",
+  "news": [
+    {
+      "date": "2026-09-28",
+      "title": "Citi and Coinbase Expand Collaboration to Connect Digital and Fiat Payments for Corporations and Consumers",
+      "url": "https://www.citigroup.com/global/news/press-release/2026/citi-coinbase-expand-collaboration-connect-digital-fiat-payments-corporations-consumers"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "Citi Becomes First Bank to Launch Multi-Market Instant Payments on the Swift Payments Scheme",
+      "url": "https://www.citigroup.com/global/news/press-release/2026/citi-first-bank-launch-multi-market-instant-payments-swift-payments-scheme"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Citi Raises Base Rate",
+      "url": "https://www.citigroup.com/global/news/press-release/2026/citi-raises-base-rate-dec-9-26"
+    }
+  ],
+  "niche": false,
+  "on_trackr": true,
+  "open": true,
+  "opens": "2026-10-19",
+  "portal": "workday",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://jobs.citi.com/job/london/client-citi-research-summer-analyst-london-united-kingdom-2027/287/102161055920",
+  "trackr_query": "site:the-trackr.com \"Citi\" summer internship 2027",
+  "trackr_results": [
+    "https://app.the-trackr.com/uk-finance/",
+    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
+    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/",
+    "https://the-trackr.com/blog/application-limits-by-firm-how-many-times-you-can-apply-in-2027/",
+    "https://the-trackr.com/blog/spring-week-timeline-2027-when-uk-finance-firms-open-applications/"
+  ],
+  "trackr_url": "https://app.the-trackr.com/uk-finance/",
+  "why_fit": "Sell-side research at a bulge-bracket bank is a front-office markets role that builds valuation, modelling and market-analysis skills valued on a banking route."
+}

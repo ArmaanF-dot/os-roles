@@ -1,27 +1,11 @@
 {
-  "id": "st-james-s-place-investment-management-economics-year-placement-placement-2027-28",
-  "trackr_query": "site:the-trackr.com \"St. James's Place\" placement 2027",
-  "trackr_results": [
-    "https://the-trackr.com/blog/uk-finance-2027-apprenticeship-timeline-when-applications-open/",
-    "https://app.the-trackr.com/uk-finance/industrial-placements",
-    "https://app.the-trackr.com/uk-finance/",
-    "https://the-trackr.com/blog/summer-2027-internship-timeline/"
-  ],
-  "on_trackr": false,
-  "trackr_url": null,
-  "open": true,
-  "programme_confirmed": true,
-  "second_source": "https://clientsites.sanctuarygraduates.co.uk/sjp2026/roles/620906?ref=SJPWebsite",
   "deadline": "2027-01-08",
-  "opens": null,
-  "family": "asset-management",
-  "location": "london",
-  "real_estate": false,
-  "portal": "other",
-  "niche": false,
-  "fit": 6,
-  "firm_summary": "St. James's Place (SJP) is one of the UK's largest wealth management firms, providing face-to-face financial advice through its partnership of advisers and managing clients' investments. Its Investment division selects and oversees external fund managers and designs the investment products offered to clients.",
   "division_notes": "A thirteen-month placement starting 26 July 2027 in the Economics team within SJP's Investment Management division in London, for students in the third year of a four-year Economics degree. The work covers monitoring and analysing macroeconomic data, maintaining macro dashboards and preparing economic reports, alongside studying for the Investment Management Certificate. The listing closes on 8 January 2027, and applications run on the Sanctuary Graduates site.",
+  "family": "asset-management",
+  "firm_summary": "St. James's Place (SJP) is one of the UK's largest wealth management firms, providing face-to-face financial advice through its partnership of advisers and managing clients' investments. Its Investment division selects and oversees external fund managers and designs the investment products offered to clients.",
+  "fit": 6,
+  "id": "st-james-s-place-investment-management-economics-year-placement-placement-2027-28",
+  "location": "london",
   "news": [
     {
       "date": "2026-07-29",
@@ -39,5 +23,21 @@
       "url": "https://www.sjp.co.uk/shareholders/corporate-news/third-quarter-new-business-inflows-and-funds-under-management-update-2026/"
     }
   ],
+  "niche": false,
+  "on_trackr": false,
+  "open": true,
+  "opens": null,
+  "portal": "other",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://clientsites.sanctuarygraduates.co.uk/sjp2026/roles/620906?ref=SJPWebsite",
+  "trackr_query": "site:the-trackr.com \"St. James's Place\" placement 2027",
+  "trackr_results": [
+    "https://the-trackr.com/blog/uk-finance-2027-apprenticeship-timeline-when-applications-open/",
+    "https://app.the-trackr.com/uk-finance/industrial-placements",
+    "https://app.the-trackr.com/uk-finance/",
+    "https://the-trackr.com/blog/summer-2027-internship-timeline/"
+  ],
+  "trackr_url": null,
   "why_fit": "A year in an investment management economics team builds macroeconomic research skills that support markets and investing roles on a banking route."
 }
