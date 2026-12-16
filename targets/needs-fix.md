@@ -33,3 +33,13 @@ Pollen Street: no careers link found on home page or sitemap; /careers returned 
 Cheyne Capital: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-15
 Vitruvian Partners: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-15
 Inflexion: no careers link on home page or sitemap; /careers returned 404 on 2026-12-15 (a Trakstar careers portal exists but is not linked from the site)
+Graphite Capital: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-16 ("Working With Us" page is about portfolio management teams, not jobs)
+Bridgepoint: site returned 403 to automated fetch on 2026-12-16 (internships page readable via web fetch; general internships info only, no dated programme)
+Hg: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-16
+Penta Capital: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-16
+Livingbridge: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-16
+Charterhouse Capital Partners: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-16
+Duke Street: no careers link found on home page or sitemap; /careers.html returned 404 on 2026-12-16
+Exponent: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-16
+RIT Capital Partners: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-16
+Sandaire: listed site failed TLS handshake (connection closed) on 2026-12-16
