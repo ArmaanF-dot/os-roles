@@ -1,0 +1,15 @@
+{
+  "detail": "https://app.the-trackr.com/uk-finance/",
+  "dropped_at": "2026-12-16T06:21:36Z",
+  "firm": "Vanguard",
+  "found_events": [
+    "2026-12-15T06-36-28Z-scout-role.found-vanguard-investment-management-internship-summer-2027.json"
+  ],
+  "id": "vanguard-investment-management-internship-summer-2027",
+  "link": "https://www.vanguardjobs.com/job/24292224/investment-management-internship-london-gb/",
+  "programme": "summer-2027",
+  "reason": "on_trackr",
+  "role": "Investment Management Internship",
+  "scout_id": "vanguard-investment-management-internship-summer-2027",
+  "source_url": "https://www.vanguardjobs.com/job/24292224/investment-management-internship-london-gb/"
+}
