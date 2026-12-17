@@ -1,27 +1,11 @@
 {
-  "id": "lloyds-banking-group-business-and-commercial-banking-internship-edinburgh-summer-2027",
-  "trackr_query": "site:the-trackr.com \"Lloyds Banking Group\" summer internship 2027",
-  "trackr_results": [
-    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
-    "https://app.the-trackr.com/uk-finance/",
-    "https://the-trackr.com/blog/blog-internship-applications-close-within-24-hours/",
-    "https://the-trackr.com/blog/application-limits-by-firm-how-many-times-you-can-apply-in-2027/"
-  ],
-  "on_trackr": true,
-  "trackr_url": "https://app.the-trackr.com/uk-finance/",
-  "open": true,
-  "programme_confirmed": true,
-  "second_source": "https://lbg.wd3.myworkdayjobs.com/en-US/Undergraduate_careers/job/Edinburgh/Business---Commercial-Banking-Internship--Edinburgh-_164866",
   "deadline": "2026-12-20",
-  "opens": "2026-11-03",
-  "family": "other",
-  "location": "uk",
-  "real_estate": false,
-  "portal": "workday",
-  "niche": false,
-  "fit": 5,
-  "firm_summary": "Lloyds Banking Group is one of the UK's largest financial services groups, spanning retail banking (Lloyds Bank, Halifax, Bank of Scotland), commercial and corporate banking, insurance and wealth (including Scottish Widows and Lloyds Wealth), and motor finance. It serves millions of UK households and businesses and is listed in London.",
   "division_notes": "An eight-week Business & Commercial Banking Internship in Edinburgh, running from 21 June to 13 August 2027 for penultimate-year students, covering client relationships, lending, foreign exchange, payments and merchant services, and support on deals, pitches and credit risk. Applications opened on 3 November 2026 and close on 20 December 2026.",
+  "family": "other",
+  "firm_summary": "Lloyds Banking Group is one of the UK's largest financial services groups, spanning retail banking (Lloyds Bank, Halifax, Bank of Scotland), commercial and corporate banking, insurance and wealth (including Scottish Widows and Lloyds Wealth), and motor finance. It serves millions of UK households and businesses and is listed in London.",
+  "fit": 5,
+  "id": "lloyds-banking-group-business-and-commercial-banking-internship-edinburgh-summer-2027",
+  "location": "uk",
   "news": [
     {
       "date": "2026-12-07",
@@ -39,5 +23,21 @@
       "url": "https://www.londonstockexchange.com/en/news/article/LLOY/2026-q3-interim-management-statement/b9a6-26-f9-ae-2a-40abbb"
     }
   ],
+  "niche": false,
+  "on_trackr": true,
+  "open": true,
+  "opens": "2026-11-03",
+  "portal": "workday",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://lbg.wd3.myworkdayjobs.com/en-US/Undergraduate_careers/job/Edinburgh/Business---Commercial-Banking-Internship--Edinburgh-_164866",
+  "trackr_query": "site:the-trackr.com \"Lloyds Banking Group\" summer internship 2027",
+  "trackr_results": [
+    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
+    "https://app.the-trackr.com/uk-finance/",
+    "https://the-trackr.com/blog/blog-internship-applications-close-within-24-hours/",
+    "https://the-trackr.com/blog/application-limits-by-firm-how-many-times-you-can-apply-in-2027/"
+  ],
+  "trackr_url": "https://app.the-trackr.com/uk-finance/",
   "why_fit": "It offers client-facing commercial banking experience with lending and deal support at a major UK bank, which is relevant to banking but sits outside investment banking, markets or investing."
 }

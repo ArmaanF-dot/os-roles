@@ -1,28 +1,11 @@
 {
-  "id": "roland-berger-junior-consultant-summer-internship-summer-2027",
-  "trackr_query": "site:the-trackr.com \"Roland Berger\" summer internship 2027",
-  "trackr_results": [
-    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
-    "https://app.the-trackr.com/uk-finance/",
-    "https://the-trackr.com/blog/how-to-use-trackr-to-find-internships-and-manage-applications/",
-    "https://the-trackr.com/blog/application-limits-by-firm-how-many-times-you-can-apply-in-2027/",
-    "https://the-trackr.com/blog/what-is-consulting-types-of-consulting-and-the-top-firms-explained/"
-  ],
-  "on_trackr": true,
-  "trackr_url": "https://app.the-trackr.com/uk-finance/",
-  "open": true,
-  "programme_confirmed": true,
-  "second_source": "https://jobs.smartrecruiters.com/RolandBerger/744000154944720-junior-consultant-summer-internship-2027",
   "deadline": "2027-01-04",
-  "opens": null,
-  "family": "consulting",
-  "location": "london",
-  "real_estate": false,
-  "portal": "other",
-  "niche": false,
-  "fit": 6,
-  "firm_summary": "Roland Berger is a global strategy consultancy founded in Munich, advising corporates, investors and public-sector clients on strategy, transformation and operations. Its London office serves UK and international clients across sectors including industrials, infrastructure and financial investors.",
   "division_notes": "An in-person, roughly eight-week Junior Consultant Summer Internship in the London office, expected to run from 5 July to 27 August 2027, aligned primarily to the Transaction & Investor Support platform with opportunities in Regulated & Infrastructure and Industrials. Applications close on Monday 4 January, a covering letter is required, and no visa sponsorship is offered.",
+  "family": "consulting",
+  "firm_summary": "Roland Berger is a global strategy consultancy founded in Munich, advising corporates, investors and public-sector clients on strategy, transformation and operations. Its London office serves UK and international clients across sectors including industrials, infrastructure and financial investors.",
+  "fit": 6,
+  "id": "roland-berger-junior-consultant-summer-internship-summer-2027",
+  "location": "london",
   "news": [
     {
       "date": "2026-12-15",
@@ -40,5 +23,22 @@
       "url": "https://www.rolandberger.com/en/media/2026/linklaters--dc-advisory--and-roland-berger-join-forces-with-the-"
     }
   ],
+  "niche": false,
+  "on_trackr": true,
+  "open": true,
+  "opens": null,
+  "portal": "other",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://jobs.smartrecruiters.com/RolandBerger/744000154944720-junior-consultant-summer-internship-2027",
+  "trackr_query": "site:the-trackr.com \"Roland Berger\" summer internship 2027",
+  "trackr_results": [
+    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
+    "https://app.the-trackr.com/uk-finance/",
+    "https://the-trackr.com/blog/how-to-use-trackr-to-find-internships-and-manage-applications/",
+    "https://the-trackr.com/blog/application-limits-by-firm-how-many-times-you-can-apply-in-2027/",
+    "https://the-trackr.com/blog/what-is-consulting-types-of-consulting-and-the-top-firms-explained/"
+  ],
+  "trackr_url": "https://app.the-trackr.com/uk-finance/",
   "why_fit": "Its Transaction & Investor Support focus gives exposure to deal and investor work, making it a reasonable consulting stepping stone towards banking, though it is not itself a banking role."
 }
