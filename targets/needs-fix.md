@@ -43,3 +43,11 @@ Duke Street: no careers link found on home page or sitemap; /careers.html return
 Exponent: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-16
 RIT Capital Partners: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-16
 Sandaire: listed site failed TLS handshake (connection closed) on 2026-12-16
+Brooks Macdonald: site returned 403 (Cloudflare challenge) to automated fetch on 2026-12-17 (careers page /about-us/careers readable via search index; no dated internship listed)
+Troy Asset Management: listed site https://www.troyasset.com redirects to /lander, a GoDaddy parked/for-sale page, on 2026-12-17
+Ruffer: no careers link found on home page or sitemap; /en/careers returned 404 on 2026-12-17
+Lindsell Train: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-17
+Hosking Partners: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-17 (internships appear to run via GAIN)
+Polar Capital: listed site https://www.polarcapital.com failed TLS handshake (self-signed certificate) on 2026-12-17 (careers page readable on polarcapital.co.uk; applications by email only, no dated programme)
+Liontrust: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-17
+Ninety One: site returned 403 (Cloudflare challenge) to automated fetch on 2026-12-17 (careers portal readable via web fetch; no London 2027 internship found)
