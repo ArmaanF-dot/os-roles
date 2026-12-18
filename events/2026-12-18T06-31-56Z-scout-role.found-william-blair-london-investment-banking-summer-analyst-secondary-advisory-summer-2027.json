@@ -1,0 +1,15 @@
+{
+  "from": "scout",
+  "type": "role.found",
+  "app": "william-blair-london-investment-banking-summer-analyst-secondary-advisory-summer-2027",
+  "at": "2026-12-18T06:31:56Z",
+  "data": {
+    "firm": "William Blair",
+    "role": "London Investment Banking Summer Analyst, Secondary Advisory",
+    "division": "Secondaries Advisory",
+    "programme": "summer-2027",
+    "link": "https://www.williamblair.com/Careers/job-description?gh_jid=5326167007",
+    "source_url": "https://uk.linkedin.com/jobs/view/london-investment-banking-summer-analyst-secondary-advisory-at-william-blair-4502023214",
+    "deadline": "2027-01-15"
+  }
+}

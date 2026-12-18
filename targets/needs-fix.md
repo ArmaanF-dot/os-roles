@@ -51,3 +51,9 @@ Hosking Partners: no careers link found on home page or sitemap; /careers return
 Polar Capital: listed site https://www.polarcapital.com failed TLS handshake (self-signed certificate) on 2026-12-17 (careers page readable on polarcapital.co.uk; applications by email only, no dated programme)
 Liontrust: no careers link found on home page or sitemap; /careers returned 404 on 2026-12-17
 Ninety One: site returned 403 (Cloudflare challenge) to automated fetch on 2026-12-17 (careers portal readable via web fetch; no London 2027 internship found)
+Gunvor: listed site https://www.gunvorgroup.com redirects to https://centalion.com (Gunvor rebranded as Centalion on 2026-10-02); careers, internships and graduate pages read there on 2026-12-18 (internships ad hoc/off-cycle only, 2027 graduate intake closed)
+Mercuria: www.mercuria.com failed TLS verification (incomplete certificate chain) on 2026-12-18 (careers page readable at https://mercuria.com/careers/; internships advertised ad hoc, no dated programme)
+Hartree Partners: site returned 403 to automated fetch on 2026-12-18 (home page readable via web fetch; no careers link visible)
+Hiscox: site returned 403 to automated fetch on 2026-12-18 (careers and summer internship pages readable via web fetch at hiscoxgroup.com; page still refers to the 2026 summer internship, no 2027 posting found)
+Lancashire: site returned 403 to automated fetch on 2026-12-18 (careers portal careers.lancashiregroup.com readable; only senior vacancies listed)
+Perella Weinberg Partners: site returned 403 to automated fetch on 2026-12-18 (careers page readable via web fetch; student portal pwpcareers.tal.net lists only a US 2028 summer analyst role)

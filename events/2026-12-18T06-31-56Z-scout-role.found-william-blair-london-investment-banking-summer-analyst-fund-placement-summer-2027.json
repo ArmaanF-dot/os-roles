@@ -1,0 +1,15 @@
+{
+  "from": "scout",
+  "type": "role.found",
+  "app": "william-blair-london-investment-banking-summer-analyst-fund-placement-summer-2027",
+  "at": "2026-12-18T06:31:56Z",
+  "data": {
+    "firm": "William Blair",
+    "role": "London Investment Banking Summer Analyst, Fund Placement",
+    "division": "Private Capital Advisory - Fund Placement",
+    "programme": "summer-2027",
+    "link": "https://www.williamblair.com/Careers/job-description?gh_jid=5329362007",
+    "source_url": "https://uk.linkedin.com/jobs/view/london-investment-banking-summer-analyst-fund-placement-at-william-blair-4502026067",
+    "deadline": "2027-01-15"
+  }
+}
