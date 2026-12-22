@@ -1,28 +1,11 @@
 {
-  "id": "citic-securities-international-citic-securities-international-internship-programme-summer-2027",
-  "trackr_query": "site:the-trackr.com \"CITIC Securities International\" summer internship 2027",
-  "trackr_results": [
-    "https://app.the-trackr.com/programme/seznp26awp/international-internship-programme-2027",
-    "https://app.the-trackr.com/",
-    "https://app.the-trackr.com/company/citic-clsa",
-    "https://app.the-trackr.com/programme/znz3q7umpo/2027-clsa-internship-information-technology",
-    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/"
-  ],
-  "on_trackr": true,
-  "trackr_url": "https://app.the-trackr.com/programme/seznp26awp/international-internship-programme-2027",
-  "open": true,
-  "programme_confirmed": true,
-  "second_source": "https://citicclsa.wd3.myworkdayjobs.com/en-US/External/job/CITIC-Securities-International-Internship-Programme-2027_JR003595-1",
   "deadline": "2027-01-31",
-  "opens": "2026-12-18",
-  "family": "ib",
-  "location": "london",
-  "real_estate": false,
-  "portal": "workday",
-  "niche": false,
-  "fit": 8,
-  "firm_summary": "CITIC Securities International is a wholly owned subsidiary of CITIC Securities, China's leading investment bank, and its overseas business platform, operating from 13 countries across Asia, Australia, Europe and the Americas. It offers research, brokerage, investment banking and capital markets services to institutional investors, corporations, governments and high-net-worth individuals, and is closely associated with the CLSA brand.",
   "division_notes": "The eight-week London internship introduces penultimate-year students to international finance, with exposure to front office and corporate functions and placement in the area most aligned with their career goals. The Workday posting was dated 18 December 2026 and gives an application deadline of 31 January 2027.",
+  "family": "ib",
+  "firm_summary": "CITIC Securities International is a wholly owned subsidiary of CITIC Securities, China's leading investment bank, and its overseas business platform, operating from 13 countries across Asia, Australia, Europe and the Americas. It offers research, brokerage, investment banking and capital markets services to institutional investors, corporations, governments and high-net-worth individuals, and is closely associated with the CLSA brand.",
+  "fit": 8,
+  "id": "citic-securities-international-citic-securities-international-internship-programme-summer-2027",
+  "location": "london",
   "news": [
     {
       "date": "2026-12-21",
@@ -40,5 +23,22 @@
       "url": "https://www.clsa.com/citic-securities-international-becomes-a-first-batch-liquidity-provider-for-lme-steel-hrc-shanghai/"
     }
   ],
+  "niche": false,
+  "on_trackr": true,
+  "open": true,
+  "opens": "2026-12-18",
+  "portal": "workday",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://citicclsa.wd3.myworkdayjobs.com/en-US/External/job/CITIC-Securities-International-Internship-Programme-2027_JR003595-1",
+  "trackr_query": "site:the-trackr.com \"CITIC Securities International\" summer internship 2027",
+  "trackr_results": [
+    "https://app.the-trackr.com/programme/seznp26awp/international-internship-programme-2027",
+    "https://app.the-trackr.com/",
+    "https://app.the-trackr.com/company/citic-clsa",
+    "https://app.the-trackr.com/programme/znz3q7umpo/2027-clsa-internship-information-technology",
+    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/"
+  ],
+  "trackr_url": "https://app.the-trackr.com/programme/seznp26awp/international-internship-programme-2027",
   "why_fit": "It offers front-office exposure at the international arm of a major investment bank, which supports a banking route."
 }

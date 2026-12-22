@@ -1,0 +1,44 @@
+{
+  "deadline": "2027-01-15",
+  "division_notes": "The London Investment Banking Summer Analyst, Debt Advisory role is a nine-week programme from 21 June to 20 August 2027, advising companies and private equity sponsors on acquisition financing, refinancing and debt structuring. The posting asks applicants to apply by Friday 15 January 2027.",
+  "family": "ib",
+  "firm_summary": "William Blair is a global investment bank and asset manager, wholly owned by its active partners, advising companies, sponsors and investors. Its London investment banking team covers advisory, debt advisory and private capital advisory work across Europe.",
+  "fit": 9,
+  "id": "william-blair-london-investment-banking-summer-analyst-debt-advisory-summer-2027",
+  "location": "london",
+  "news": [
+    {
+      "date": "2026-12-21",
+      "title": "William Blair served as financial advisor to Arcline Investment Management on a single-asset continuation fund for Kings III Emergency Communications",
+      "url": "https://www.williamblair.com/News/Arcline-and-Kings-III-Emergency-Communications-Transaction"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "William Blair acted as exclusive financial advisor to Golf Genius on its pending acquisition by Xplor Technologies",
+      "url": "https://www.williamblair.com/News/Golf-Genius-and-Xplor-Technologies-Transaction"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "William Blair Adds Senior Technology Banker to Expand Private Markets Coverage in Europe",
+      "url": "https://www.williamblair.com/News/William-Blair-Adds-Senior-Technology-Banker-to-Expand-Private-Markets-Coverage-in-Europe"
+    }
+  ],
+  "niche": true,
+  "on_trackr": true,
+  "open": true,
+  "opens": null,
+  "portal": "greenhouse",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://www.williamblair.com/Careers/job-description?gh_jid=5331089007",
+  "trackr_query": "site:the-trackr.com \"William Blair\" summer internship 2027",
+  "trackr_results": [
+    "https://app.the-trackr.com/programme/ffnuc2ppup/investment-banking-summer-analyst-fund-placement",
+    "https://app.the-trackr.com/programme/0u604uq5gw/investment-banking-summer-analyst-secondary-advisory",
+    "https://app.the-trackr.com/us-finance-2027/summer-internships",
+    "https://app.the-trackr.com/programme/iir7vv973l/investment-banking-summer-2027-analyst",
+    "https://app.the-trackr.com/programme/givqo9g15t/2027-investment-banking-summer-analyst"
+  ],
+  "trackr_url": "https://app.the-trackr.com/programme/iir7vv973l/investment-banking-summer-2027-analyst",
+  "why_fit": "Debt advisory is front-office investment banking on live financing transactions, a direct banking route."
+}
