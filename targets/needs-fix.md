@@ -57,3 +57,5 @@ Hartree Partners: site returned 403 to automated fetch on 2026-12-18 (home page 
 Hiscox: site returned 403 to automated fetch on 2026-12-18 (careers and summer internship pages readable via web fetch at hiscoxgroup.com; page still refers to the 2026 summer internship, no 2027 posting found)
 Lancashire: site returned 403 to automated fetch on 2026-12-18 (careers portal careers.lancashiregroup.com readable; only senior vacancies listed)
 Perella Weinberg Partners: site returned 403 to automated fetch on 2026-12-18 (careers page readable via web fetch; student portal pwpcareers.tal.net lists only a US 2028 summer analyst role)
+finnCap: listed site https://www.finncap.com redirects/rebranded to Cavendish (https://www.cavendish.com); careers page readable at https://www.cavendish.com/careers/ on 2026-12-23 with no 2027 internship or placement listings
+Mako: listed site https://www.makotrading.com dropped connection on 2026-12-23 (active site is https://www.mako.com with early careers at https://www.mako.com/early-careers and Greenhouse board mako; 0 open internships)

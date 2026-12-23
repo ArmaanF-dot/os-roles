@@ -1,0 +1,15 @@
+{
+  "from": "scout",
+  "type": "role.found",
+  "app": "drw-software-developer-intern-summer-2027",
+  "at": "2026-12-23T06:26:26Z",
+  "data": {
+    "firm": "DRW",
+    "role": "Software Developer Intern",
+    "division": "Technology",
+    "programme": "summer-2027",
+    "link": "https://drw.com/work-at-drw/listings/software-developer-intern-3450191",
+    "source_url": "https://www.drw.com/work-at-drw/graduates",
+    "deadline": "rolling"
+  }
+}
