@@ -1,0 +1,44 @@
+{
+  "id": "jane-street-strategy-and-product-internship-london-summer-2027",
+  "trackr_query": "site:the-trackr.com \"Jane Street\" summer internship 2027",
+  "trackr_results": [
+    "https://app.the-trackr.com/company/jane-street",
+    "https://app.the-trackr.com/programme/pqi68hrixa/2027-summer-internship",
+    "https://app.the-trackr.com/programme/v02o5nax8v/internship-2027",
+    "https://the-trackr.com/blog/spring-week-timeline-2027-when-uk-finance-firms-open-applications/",
+    "https://app.the-trackr.com/hong-kong-finance/summer-internships"
+  ],
+  "on_trackr": true,
+  "trackr_url": "https://app.the-trackr.com/company/jane-street",
+  "open": true,
+  "programme_confirmed": true,
+  "second_source": "https://www.janestreet.com/join-jane-street/position/8518854002/",
+  "deadline": "rolling",
+  "opens": null,
+  "family": "market-maker",
+  "location": "london",
+  "real_estate": false,
+  "portal": "greenhouse",
+  "niche": true,
+  "fit": 6,
+  "firm_summary": "Jane Street is a quantitative trading firm and liquidity provider, with internship roles across offices in New York, London and Hong Kong. Its work spans quantitative research, software and the business operations that support trading.",
+  "division_notes": "Strategy and Product interns work as generalists on cross-functional business projects, combining big-picture thinking with analytical problem-solving across the firm. The London internship runs from June to September.",
+  "news": [
+    {
+      "date": "2026-08-14",
+      "title": "Jane Street took $15 billion hit in July tied to Situational Awareness, AI selloff, sources say",
+      "url": "https://www.reuters.com/business/finance/jane-street-took-15-billion-hit-july-tied-situational-awareness-sources-say-2026-08-14/"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "Jane Street to double London office space after breakneck growth",
+      "url": "https://www.ft.com/content/cce116f4-2cd6-4c1f-ae19-df0fc24c9252"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Jane Street Emerges as Citadel Securities Rival in US Retail Options Boom",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/jane-street-emerges-as-citadel-securities-rival-in-us-retail-options-boom"
+    }
+  ],
+  "why_fit": "Jane Street is a leading market maker, and the Strategy and Product internship gives business-side exposure to how a trading firm is run, though it is not a front-office trading seat."
+}

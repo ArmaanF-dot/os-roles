@@ -1,0 +1,44 @@
+{
+  "id": "drw-software-developer-intern-summer-2027",
+  "trackr_query": "site:the-trackr.com \"DRW\" summer internship 2027",
+  "trackr_results": [
+    "https://app.the-trackr.com/company/drw",
+    "https://the-trackr.com/blog/uk-tech-summer-2027-internship-timeline-when-applications-open/",
+    "https://app.the-trackr.com/us-tech/summer-internships",
+    "https://app.the-trackr.com/us-finance-2028/summer-internships",
+    "https://the-trackr.com/blog/summer-2027-internship-timeline/"
+  ],
+  "on_trackr": true,
+  "trackr_url": "https://app.the-trackr.com/company/drw",
+  "open": true,
+  "programme_confirmed": true,
+  "second_source": "https://drw.com/work-at-drw/listings/software-developer-intern-3450191",
+  "deadline": null,
+  "opens": null,
+  "family": "market-maker",
+  "location": "london",
+  "real_estate": false,
+  "portal": "firm-site",
+  "niche": true,
+  "fit": 3,
+  "firm_summary": "DRW is a diversified trading firm headquartered in Chicago, with offices across the US, Canada, Europe and Asia. It trades its own capital across fixed income, ETFs, equities, FX, commodities and energy, and has expanded into real estate, venture capital and cryptoassets.",
+  "division_notes": "The London Software Developer Intern builds trading and risk applications, including exchange-data decoders and tools used with quantitative traders and researchers. It is a ten-week technology internship starting in summer 2027.",
+  "news": [
+    {
+      "date": "2026-10-17",
+      "title": "Jump and DRW Expand Into AI Compute Derivatives",
+      "url": "https://t.signalplus.com/crypto-news/detail/jump-drw-gpu-compute-trading-market"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "DRW Plans Asset Management Foray With Compute, Crypto Focus",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-24/drw-plans-asset-management-foray-with-compute-crypto-focus"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Trading Firm Says Ex-Worker Stole Prediction Market Strategy",
+      "url": "https://www.law360.com/articles/2559802/trading-firm-says-ex-worker-stole-prediction-market-strategy"
+    }
+  ],
+  "why_fit": "DRW is a major proprietary trading firm, but this software internship is a technical role and a weak route into front-office banking for an economics student."
+}
