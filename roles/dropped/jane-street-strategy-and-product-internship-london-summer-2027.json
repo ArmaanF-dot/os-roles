@@ -1,0 +1,15 @@
+{
+  "detail": "https://app.the-trackr.com/company/jane-street",
+  "dropped_at": "2026-12-29T06:21:19Z",
+  "firm": "Jane Street",
+  "found_events": [
+    "2026-12-23T06-26-27Z-scout-role.found-jane-street-strategy-and-product-internship-london-summer-2027.json"
+  ],
+  "id": "jane-street-strategy-and-product-internship-london-summer-2027",
+  "link": "https://www.janestreet.com/join-jane-street/apply/8518854002?gh_jid=8518854002",
+  "programme": "summer-2027",
+  "reason": "on_trackr",
+  "role": "Strategy and Product Internship, London",
+  "scout_id": "jane-street-strategy-and-product-internship-london-summer-2027",
+  "source_url": "https://www.janestreet.com/join-jane-street/position/8518854002/"
+}

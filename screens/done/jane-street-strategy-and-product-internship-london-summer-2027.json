@@ -1,28 +1,11 @@
 {
-  "id": "jane-street-strategy-and-product-internship-london-summer-2027",
-  "trackr_query": "site:the-trackr.com \"Jane Street\" summer internship 2027",
-  "trackr_results": [
-    "https://app.the-trackr.com/company/jane-street",
-    "https://app.the-trackr.com/programme/pqi68hrixa/2027-summer-internship",
-    "https://app.the-trackr.com/programme/v02o5nax8v/internship-2027",
-    "https://the-trackr.com/blog/spring-week-timeline-2027-when-uk-finance-firms-open-applications/",
-    "https://app.the-trackr.com/hong-kong-finance/summer-internships"
-  ],
-  "on_trackr": true,
-  "trackr_url": "https://app.the-trackr.com/company/jane-street",
-  "open": true,
-  "programme_confirmed": true,
-  "second_source": "https://www.janestreet.com/join-jane-street/position/8518854002/",
   "deadline": "rolling",
-  "opens": null,
-  "family": "market-maker",
-  "location": "london",
-  "real_estate": false,
-  "portal": "greenhouse",
-  "niche": true,
-  "fit": 6,
-  "firm_summary": "Jane Street is a quantitative trading firm and liquidity provider, with internship roles across offices in New York, London and Hong Kong. Its work spans quantitative research, software and the business operations that support trading.",
   "division_notes": "Strategy and Product interns work as generalists on cross-functional business projects, combining big-picture thinking with analytical problem-solving across the firm. The London internship runs from June to September.",
+  "family": "market-maker",
+  "firm_summary": "Jane Street is a quantitative trading firm and liquidity provider, with internship roles across offices in New York, London and Hong Kong. Its work spans quantitative research, software and the business operations that support trading.",
+  "fit": 6,
+  "id": "jane-street-strategy-and-product-internship-london-summer-2027",
+  "location": "london",
   "news": [
     {
       "date": "2026-08-14",
@@ -40,5 +23,22 @@
       "url": "https://www.bloomberg.com/news/articles/2026-12-14/jane-street-emerges-as-citadel-securities-rival-in-us-retail-options-boom"
     }
   ],
+  "niche": true,
+  "on_trackr": true,
+  "open": true,
+  "opens": null,
+  "portal": "greenhouse",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://www.janestreet.com/join-jane-street/position/8518854002/",
+  "trackr_query": "site:the-trackr.com \"Jane Street\" summer internship 2027",
+  "trackr_results": [
+    "https://app.the-trackr.com/company/jane-street",
+    "https://app.the-trackr.com/programme/pqi68hrixa/2027-summer-internship",
+    "https://app.the-trackr.com/programme/v02o5nax8v/internship-2027",
+    "https://the-trackr.com/blog/spring-week-timeline-2027-when-uk-finance-firms-open-applications/",
+    "https://app.the-trackr.com/hong-kong-finance/summer-internships"
+  ],
+  "trackr_url": "https://app.the-trackr.com/company/jane-street",
   "why_fit": "Jane Street is a leading market maker, and the Strategy and Product internship gives business-side exposure to how a trading firm is run, though it is not a front-office trading seat."
 }
