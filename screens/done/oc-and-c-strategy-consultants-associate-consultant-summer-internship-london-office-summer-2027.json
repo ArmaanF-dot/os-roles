@@ -1,28 +1,11 @@
 {
-  "id": "oc-and-c-strategy-consultants-associate-consultant-summer-internship-london-office-summer-2027",
-  "trackr_query": "site:the-trackr.com \"OC&C Strategy Consultants\" summer internship 2027",
-  "trackr_results": [
-    "https://app.the-trackr.com/uk-finance/summer-internships",
-    "https://app.the-trackr.com/us-finance-2027/summer-internships",
-    "https://app.the-trackr.com/us-finance-2027/full-time-programmes",
-    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
-    "https://the-trackr.com/blog/us-finance-summer-2028-timeline/"
-  ],
-  "on_trackr": true,
-  "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
-  "open": true,
-  "programme_confirmed": true,
-  "second_source": "https://careers.occstrategy.com/vacancies/392/associate-consultant-summer-internship-2027-london-office.html",
   "deadline": "2027-01-04",
-  "opens": null,
-  "family": "consulting",
-  "location": "london",
-  "real_estate": false,
-  "portal": "firm-site",
-  "niche": true,
-  "fit": 5,
-  "firm_summary": "OC&C Strategy Consultants is a global strategy consulting firm founded in London in 1987. It advises clients on where to play and how to win, with a focus on strategy and M&A across retail, leisure and hospitality, consumer goods, technology and media, B2B products and services, and private equity.",
   "division_notes": "The Associate Consultant Summer Internship is an eight-week London programme for penultimate-year students, provisionally running from 28 June to 20 August 2027. Interns support strategy projects, from field research and data analysis to recommendations for senior management.",
+  "family": "consulting",
+  "firm_summary": "OC&C Strategy Consultants is a global strategy consulting firm founded in London in 1987. It advises clients on where to play and how to win, with a focus on strategy and M&A across retail, leisure and hospitality, consumer goods, technology and media, B2B products and services, and private equity.",
+  "fit": 5,
+  "id": "oc-and-c-strategy-consultants-associate-consultant-summer-internship-london-office-summer-2027",
+  "location": "london",
   "news": [
     {
       "date": "2026-12-23",
@@ -40,5 +23,22 @@
       "url": "https://www.occstrategy.com/en/occ-advises-ocu-group-and-triton-partners-on-sale-to-tdr-capital/"
     }
   ],
+  "niche": true,
+  "on_trackr": true,
+  "open": true,
+  "opens": null,
+  "portal": "firm-site",
+  "programme_confirmed": true,
+  "real_estate": false,
+  "second_source": "https://careers.occstrategy.com/vacancies/392/associate-consultant-summer-internship-2027-london-office.html",
+  "trackr_query": "site:the-trackr.com \"OC&C Strategy Consultants\" summer internship 2027",
+  "trackr_results": [
+    "https://app.the-trackr.com/uk-finance/summer-internships",
+    "https://app.the-trackr.com/us-finance-2027/summer-internships",
+    "https://app.the-trackr.com/us-finance-2027/full-time-programmes",
+    "https://the-trackr.com/blog/summer-2027-internship-timeline/",
+    "https://the-trackr.com/blog/us-finance-summer-2028-timeline/"
+  ],
+  "trackr_url": "https://app.the-trackr.com/uk-finance/summer-internships",
   "why_fit": "Strategy and commercial due diligence work at OC&C builds the analytical and client skills used in banking, though the role is consulting rather than front-office finance."
 }
