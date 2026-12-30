@@ -61,3 +61,4 @@ finnCap: listed site https://www.finncap.com redirects/rebranded to Cavendish (h
 Mako: listed site https://www.makotrading.com dropped connection on 2026-12-23 (active site is https://www.mako.com with early careers at https://www.mako.com/early-careers and Greenhouse board mako; 0 open internships)
 Capula: listed site https://www.capulagroup.com is a Namecheap parked/auction page on 2026-12-29
 Egerton Capital: no careers link found on home page on 2026-12-29
+Arcmont: https://arcmont.com loaded on 2026-12-30 but no careers link was found on the home page
